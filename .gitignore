@@ -1,0 +1,36 @@
+# CodeIgniter Session Files
+application/cache/sessions/ci_session*
+
+# Logs
+application/logs/*.php
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.local
+
+# Node (if used)
+node_modules/
+npm-debug.log
+yarn-error.log
