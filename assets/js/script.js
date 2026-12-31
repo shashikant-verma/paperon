@@ -434,4 +434,59 @@ document.addEventListener('DOMContentLoaded', function () {
 
         startAutoPlay();
     });
+
+    // Staggered Scroll-Reveal Entrance for Benefits & How Ordering Works Cards
+    (function initB2BCardsScrollReveal() {
+        var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced || !('IntersectionObserver' in window)) {
+            return;
+        }
+
+        var groups = [
+            document.querySelectorAll('#b2b-benefits .b2b-benefit-card'),
+            document.querySelectorAll('#how-ordering-works .b2b-step-card')
+        ];
+
+        groups.forEach(function (nodeList) {
+            if (!nodeList || !nodeList.length) {
+                return;
+            }
+            var cards = Array.prototype.slice.call(nodeList);
+            cards.forEach(function (card) {
+                card.classList.add('po-reveal-pending');
+            });
+
+            var groupTriggered = false;
+            var revealGroup = function () {
+                if (groupTriggered) {
+                    return;
+                }
+                groupTriggered = true;
+                cards.forEach(function (card, idx) {
+                    var delayMs = idx * 120;
+                    card.style.transitionDelay = delayMs + 'ms';
+                    window.requestAnimationFrame(function () {
+                        card.classList.add('is-revealed');
+                    });
+                    window.setTimeout(function () {
+                        card.style.transitionDelay = '0ms';
+                    }, delayMs + 720);
+                });
+            };
+
+            var observer = new IntersectionObserver(function (entries) {
+                for (var i = 0; i < entries.length; i++) {
+                    if (entries[i].isIntersecting) {
+                        revealGroup();
+                        observer.disconnect();
+                        break;
+                    }
+                }
+            }, { threshold: 0.15 });
+
+            cards.forEach(function (card) {
+                observer.observe(card);
+            });
+        });
+    })();
 });

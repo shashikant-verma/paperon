@@ -1080,74 +1080,111 @@
         </div>
 
         <div class="products-custom-banner mt-4">
+            <span class="products-custom-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+            </span>
             <div class="products-custom-copy">
                 <h3 class="products-custom-title">Looking for Barcode Labels, Shipping Labels, or Custom Printed Rolls?</h3>
                 <p class="products-custom-desc">Custom label dimensions, brand logo printing, and wholesale carton quantities are quoted to order with GST invoicing.</p>
             </div>
             <div class="products-custom-actions">
                 <button type="button" data-whatsapp-message="Hi PaperOn Team! I would like bulk pricing and specifications for Barcode/Shipping Labels or Custom Logo Printed Thermal Rolls." class="btn btn-dark banner-wa-trigger"><i class="fi fi-brands-whatsapp me-2" aria-hidden="true"></i>Request Custom Quote</button>
-                <a href="<?php echo base_url('Contact'); ?>" class="btn btn-primary">Contact Sales</a>
+                <a href="<?php echo base_url('Contact'); ?>" class="btn btn-primary">Contact Sales &rarr;</a>
             </div>
         </div>
     </div>
 </section>
+<div class="b2b-unified-showcase">
 <section id="b2b-benefits" class="b2b-benefits-section" aria-label="PaperOn B2B Order Benefits">
-    <div class="container">
+    <div class="b2b-bg-decor b2b-decor-benefits" aria-hidden="true">
+        <svg class="b2b-benefits-blob-tl" viewBox="0 0 280 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="38" cy="24" r="168" fill="#F0522A" fill-opacity="0.16"/>
+            <circle cx="38" cy="24" r="196" stroke="#F0522A" stroke-opacity="0.10" stroke-width="1.5"/>
+        </svg>
+        <svg class="b2b-benefits-blob-tr" viewBox="0 0 220 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="205" cy="40" r="138" fill="#F0522A" fill-opacity="0.09"/>
+        </svg>
+        <svg class="b2b-benefits-dots-tr" viewBox="0 0 120 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#F0522A" fill-opacity="0.22">
+                <circle cx="12" cy="12" r="2.2"/><circle cx="36" cy="12" r="2.2"/><circle cx="60" cy="12" r="2.2"/><circle cx="84" cy="12" r="2.2"/><circle cx="108" cy="12" r="2.2"/>
+                <circle cx="12" cy="36" r="2.2"/><circle cx="36" cy="36" r="2.2"/><circle cx="60" cy="36" r="2.2"/><circle cx="84" cy="36" r="2.2"/><circle cx="108" cy="36" r="2.2"/>
+                <circle cx="12" cy="60" r="2.2"/><circle cx="36" cy="60" r="2.2"/><circle cx="60" cy="60" r="2.2"/><circle cx="84" cy="60" r="2.2"/><circle cx="108" cy="60" r="2.2"/>
+                <circle cx="12" cy="84" r="2.2"/><circle cx="36" cy="84" r="2.2"/><circle cx="60" cy="84" r="2.2"/><circle cx="84" cy="84" r="2.2"/><circle cx="108" cy="84" r="2.2"/>
+            </g>
+        </svg>
+        <svg class="b2b-benefits-wave-bottom" viewBox="0 0 1440 110" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 78C320 18 680 105 1040 52C1230 24 1360 40 1440 62V110H0V78Z" fill="#F0522A" fill-opacity="0.06"/>
+            <path d="M0 90C360 45 720 118 1120 68C1280 48 1380 60 1440 74V110H0V90Z" fill="#FFFFFF" fill-opacity="0.65"/>
+        </svg>
+    </div>
+    <div class="container b2b-section-inner">
+        <div class="b2b-section-header text-center">
+            <div class="b2b-eyebrow-wrap">
+                <span class="b2b-eyebrow-line" aria-hidden="true"></span>
+                <span class="b2b-pill-eyebrow b2b-pill-with-icon">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="#F0522A" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    WHY CHOOSE PAPERON
+                </span>
+                <span class="b2b-eyebrow-line" aria-hidden="true"></span>
+            </div>
+            <h2 class="b2b-section-heading">Flexible MOQ for Your <span class="b2b-heading-accent">Business</span></h2>
+        </div>
+
         <div class="b2b-benefits-grid">
             <article class="b2b-benefit-card b2b-benefit-orange">
-                <div class="b2b-benefit-top">
-                    <span class="b2b-benefit-icon" aria-hidden="true">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
-                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
-                        </svg>
-                    </span>
-                    <span class="b2b-benefit-badge">&bull; Flexible MOQ</span>
-                </div>
+                <span class="b2b-card-fx-surface" aria-hidden="true"></span>
+                <span class="b2b-benefit-icon" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                </span>
+                <span class="b2b-benefit-badge">Flexible MOQ</span>
                 <h3 class="b2b-benefit-title">Small Quantity Orders</h3>
                 <p class="b2b-benefit-subtitle">Custom Logo Printing &amp; Low MOQ</p>
             </article>
 
             <article class="b2b-benefit-card b2b-benefit-slate">
-                <div class="b2b-benefit-top">
-                    <span class="b2b-benefit-icon" aria-hidden="true">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
-                            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
-                        </svg>
-                    </span>
-                    <span class="b2b-benefit-badge">&bull; Live Active</span>
-                </div>
+                <span class="b2b-card-fx-surface" aria-hidden="true"></span>
+                <span class="b2b-benefit-icon" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                        <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                    </svg>
+                </span>
+                <span class="b2b-benefit-badge">Live Active</span>
                 <h3 class="b2b-benefit-title">Support 24/7</h3>
                 <p class="b2b-benefit-subtitle">Direct Dispatch &amp; Phone Helpline</p>
             </article>
 
             <article class="b2b-benefit-card b2b-benefit-orange">
-                <div class="b2b-benefit-top">
-                    <span class="b2b-benefit-icon" aria-hidden="true">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                            <polyline points="9 12 11 14 15 10"></polyline>
-                        </svg>
-                    </span>
-                    <span class="b2b-benefit-badge">&bull; Verified Grade</span>
-                </div>
+                <span class="b2b-card-fx-surface" aria-hidden="true"></span>
+                <span class="b2b-benefit-icon" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                </span>
+                <span class="b2b-benefit-badge">Verified Grade</span>
                 <h3 class="b2b-benefit-title">100% Safety</h3>
                 <p class="b2b-benefit-subtitle">Certified BPA-Free &amp; Lab Tested</p>
             </article>
 
             <article class="b2b-benefit-card b2b-benefit-slate">
-                <div class="b2b-benefit-top">
-                    <span class="b2b-benefit-icon" aria-hidden="true">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-                            <polyline points="2 17 12 22 22 17"></polyline>
-                            <polyline points="2 12 12 17 22 12"></polyline>
-                        </svg>
-                    </span>
-                    <span class="b2b-benefit-badge">&bull; Save Up To 35%</span>
-                </div>
+                <span class="b2b-card-fx-surface" aria-hidden="true"></span>
+                <span class="b2b-benefit-icon" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                </span>
+                <span class="b2b-benefit-badge">Save Up To 35%</span>
                 <h3 class="b2b-benefit-title">Bulk Orders</h3>
                 <p class="b2b-benefit-subtitle">Direct Factory Wholesale Pricing</p>
             </article>
@@ -1155,19 +1192,36 @@
     </div>
 </section>
 <section id="how-ordering-works" class="section b2b-steps-section" aria-label="How Ordering Works">
-    <div class="container">
+    <div class="b2b-bg-decor b2b-decor-steps" aria-hidden="true">
+        <svg class="b2b-steps-dots-bl" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#F0522A" fill-opacity="0.20">
+                <circle cx="12" cy="12" r="2.2"/><circle cx="36" cy="12" r="2.2"/><circle cx="60" cy="12" r="2.2"/><circle cx="84" cy="12" r="2.2"/>
+                <circle cx="12" cy="36" r="2.2"/><circle cx="36" cy="36" r="2.2"/><circle cx="60" cy="36" r="2.2"/><circle cx="84" cy="36" r="2.2"/>
+                <circle cx="12" cy="60" r="2.2"/><circle cx="36" cy="60" r="2.2"/><circle cx="60" cy="60" r="2.2"/><circle cx="84" cy="60" r="2.2"/>
+                <circle cx="12" cy="84" r="2.2"/><circle cx="36" cy="84" r="2.2"/><circle cx="60" cy="84" r="2.2"/><circle cx="84" cy="84" r="2.2"/>
+            </g>
+        </svg>
+        <svg class="b2b-steps-peach-r" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M280 20C180 35 120 115 145 220H280V20Z" fill="#F0522A" fill-opacity="0.11"/>
+        </svg>
+        <svg class="b2b-decor-wave-steps" viewBox="0 0 1440 160" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 95C340 20 720 145 1120 75C1270 48 1370 52 1440 72V160H0V95Z" fill="#FFFFFF" fill-opacity="0.95"/>
+        </svg>
+    </div>
+    <div class="container b2b-section-inner">
         <div class="b2b-section-header text-center">
             <div class="b2b-eyebrow-wrap">
                 <span class="b2b-eyebrow-line" aria-hidden="true"></span>
                 <span class="b2b-pill-eyebrow">01 / HOW ORDERING WORKS</span>
                 <span class="b2b-eyebrow-line" aria-hidden="true"></span>
             </div>
-            <h2 class="b2b-section-heading">Frictionless <span class="text-primary">B2B</span> Supply Chain</h2>
+            <h2 class="b2b-section-heading">Frictionless <span class="b2b-heading-accent">B2B</span> Supply Chain</h2>
             <p class="b2b-section-subtitle">From inquiry to dispatch &mdash; a smooth, transparent and efficient process.</p>
         </div>
 
         <div class="b2b-steps-row">
             <div class="b2b-step-card">
+                <span class="b2b-card-fx-surface" aria-hidden="true"></span>
                 <span class="b2b-step-circle" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
@@ -1184,6 +1238,7 @@
             <span class="b2b-step-arrow" aria-hidden="true">&rarr;</span>
 
             <div class="b2b-step-card">
+                <span class="b2b-card-fx-surface" aria-hidden="true"></span>
                 <span class="b2b-step-circle" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
@@ -1201,6 +1256,7 @@
             <span class="b2b-step-arrow" aria-hidden="true">&rarr;</span>
 
             <div class="b2b-step-card">
+                <span class="b2b-card-fx-surface" aria-hidden="true"></span>
                 <span class="b2b-step-circle" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
@@ -1216,6 +1272,7 @@
             <span class="b2b-step-arrow" aria-hidden="true">&rarr;</span>
 
             <div class="b2b-step-card">
+                <span class="b2b-card-fx-surface" aria-hidden="true"></span>
                 <span class="b2b-step-circle" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <rect x="1" y="3" width="15" height="13"></rect>
@@ -1234,14 +1291,15 @@
 </section>
 
 <section id="size-guide" class="section b2b-size-guide-section" aria-label="Thermal Roll Size Guide">
-    <div class="container">
-        <div class="b2b-section-header text-center">
+    <div class="container b2b-section-inner">
+        <div class="b2b-section-header text-center b2b-size-header">
             <div class="b2b-eyebrow-wrap">
                 <span class="b2b-eyebrow-line" aria-hidden="true"></span>
                 <span class="b2b-pill-eyebrow">02 / SIZE GUIDE</span>
                 <span class="b2b-eyebrow-line" aria-hidden="true"></span>
             </div>
-            <h2 class="b2b-section-heading">Thermal Roll Sizing &amp; Machine Compatibility</h2>
+            <h2 class="b2b-section-heading b2b-size-heading">Thermal Roll Sizing &amp;<br>Machine <span class="b2b-heading-accent">Compatibility</span></h2>
+            <p class="b2b-section-subtitle b2b-size-subtitle">Detailed technical dimensions and compatible billing terminals, EDC machines, and POS printers.</p>
         </div>
 
         <div class="b2b-size-table-wrap">
@@ -1293,14 +1351,36 @@
 </section>
 
 <section id="faq" class="section b2b-faq-section" aria-label="Frequently Asked Questions">
-    <div class="container">
+    <div class="b2b-bg-decor b2b-decor-faq" aria-hidden="true">
+        <svg class="b2b-decor-qmark" viewBox="0 0 120 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 52C22 28 40 14 63 14C87 14 103 29 103 50C103 69 91 79 77 88C67 95 63 102 63 116V122" stroke="#F0522A" stroke-opacity="0.18" stroke-width="26" stroke-linecap="round"/>
+            <circle cx="63" cy="156" r="14" fill="#F0522A" fill-opacity="0.18"/>
+        </svg>
+        <svg class="b2b-faq-dots-mr" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#F0522A" fill-opacity="0.18">
+                <circle cx="12" cy="12" r="2.2"/><circle cx="36" cy="12" r="2.2"/><circle cx="60" cy="12" r="2.2"/><circle cx="84" cy="12" r="2.2"/>
+                <circle cx="12" cy="36" r="2.2"/><circle cx="36" cy="36" r="2.2"/><circle cx="60" cy="36" r="2.2"/><circle cx="84" cy="36" r="2.2"/>
+                <circle cx="12" cy="60" r="2.2"/><circle cx="36" cy="60" r="2.2"/><circle cx="60" cy="60" r="2.2"/><circle cx="84" cy="60" r="2.2"/>
+                <circle cx="12" cy="84" r="2.2"/><circle cx="36" cy="84" r="2.2"/><circle cx="60" cy="84" r="2.2"/><circle cx="84" cy="84" r="2.2"/>
+            </g>
+        </svg>
+        <svg class="b2b-faq-circle-r" viewBox="0 0 180 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="165" cy="120" r="95" fill="#F0522A" fill-opacity="0.09"/>
+        </svg>
+        <svg class="b2b-decor-wave-faq" viewBox="0 0 1440 240" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 165C260 110 540 215 920 175C1190 148 1340 90 1440 42V240H0V165Z" fill="#F0522A" fill-opacity="0.16"/>
+            <path d="M340 240C680 188 1080 142 1440 22V240H340Z" fill="#F0522A" fill-opacity="0.72"/>
+            <path d="M580 240C910 202 1210 154 1440 68V240H580Z" fill="#F0522A"/>
+        </svg>
+    </div>
+    <div class="container b2b-section-inner">
         <div class="b2b-section-header text-center">
             <div class="b2b-eyebrow-wrap">
                 <span class="b2b-eyebrow-line" aria-hidden="true"></span>
                 <span class="b2b-pill-eyebrow">03 / FREQUENTLY ASKED QUESTIONS</span>
                 <span class="b2b-eyebrow-line" aria-hidden="true"></span>
             </div>
-            <h2 class="b2b-section-heading">Got Questions? We Have <span class="text-primary">Answers</span></h2>
+            <h2 class="b2b-section-heading">Got Questions? We Have <span class="b2b-heading-accent">Answers</span></h2>
         </div>
 
         <div class="accordion b2b-faq-accordion" id="paperonFaqAccordion">
@@ -1362,15 +1442,43 @@
         </div>
     </div>
 </section>
-<section class="section" id="testimonial">
-    <div class="container">
+</div>
+<section class="section po-testimonial-section" id="testimonial" aria-label="Customer Testimonials">
+    <div class="po-section-decor" aria-hidden="true">
+        <svg class="po-testi-blob-tl" viewBox="0 0 240 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 0H188C188 96 105 166 0 166V0Z" fill="#F0522A" fill-opacity="0.28"/>
+            <path d="M0 192C128 192 216 112 228 0" stroke="#E9E9E7" stroke-width="1.5"/>
+        </svg>
+        <svg class="po-testi-dots-tr" viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#E9E9E7">
+                <circle cx="8" cy="8" r="2.5"/><circle cx="28" cy="8" r="2.5"/><circle cx="48" cy="8" r="2.5"/><circle cx="68" cy="8" r="2.5"/><circle cx="88" cy="8" r="2.5"/><circle cx="108" cy="8" r="2.5"/>
+                <circle cx="8" cy="26" r="2.5"/><circle cx="28" cy="26" r="2.5"/><circle cx="48" cy="26" r="2.5"/><circle cx="68" cy="26" r="2.5"/><circle cx="88" cy="26" r="2.5"/><circle cx="108" cy="26" r="2.5"/>
+                <circle cx="8" cy="44" r="2.5"/><circle cx="28" cy="44" r="2.5"/><circle cx="48" cy="44" r="2.5"/><circle cx="68" cy="44" r="2.5"/><circle cx="88" cy="44" r="2.5"/><circle cx="108" cy="44" r="2.5"/>
+                <circle cx="8" cy="62" r="2.5"/><circle cx="28" cy="62" r="2.5"/><circle cx="48" cy="62" r="2.5"/><circle cx="68" cy="62" r="2.5"/><circle cx="88" cy="62" r="2.5"/><circle cx="108" cy="62" r="2.5"/>
+            </g>
+        </svg>
+        <svg class="po-testi-circle-r" viewBox="0 0 160 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="130" cy="110" r="88" fill="#F0522A" fill-opacity="0.06"/>
+            <circle cx="130" cy="110" r="108" stroke="#E9E9E7" stroke-width="1.2"/>
+        </svg>
+        <svg class="po-testi-bottom-curve" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 32C280 96 620 8 980 54C1210 83 1350 64 1440 36V120H0V32Z" fill="#FFFFFF" fill-opacity="0.72"/>
+            <path d="M0 78C360 18 760 112 1140 52C1290 28 1380 42 1440 60V120H0V78Z" fill="#FFFFFF"/>
+        </svg>
+    </div>
+
+    <div class="container po-section-content">
         <div class="row justify-content-center">
             <div class="col-lg-10 text-center">
-                <span class="testimonial-pill-badge">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                    TESTIMONIALS
-                </span>
-                <h2 class="testimonial-main-heading">What Our <span class="text-primary">Happy Customers</span> Say</h2>
+                <div class="po-eyebrow-wrap">
+                    <span class="po-eyebrow-line" aria-hidden="true"></span>
+                    <span class="testimonial-pill-badge po-pill-badge">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        TESTIMONIALS
+                    </span>
+                    <span class="po-eyebrow-line" aria-hidden="true"></span>
+                </div>
+                <h2 class="testimonial-main-heading">What Our <span class="po-accent-word">Happy Customers</span> Say</h2>
                 <div class="testimonial-trust-bar">
                     <span class="d-inline-flex align-items-center gap-2">
                         <span class="testimonial-trust-stars" aria-label="5 out of 5 stars">
@@ -1380,12 +1488,12 @@
                             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                         </span>
-                        <span><strong>4.9/5</strong> Average Rating</span>
+                        <span><strong>4.9/5</strong> <span class="po-trust-sub">Average Rating</span></span>
                     </span>
-                    <span class="testimonial-trust-dot">&bull;</span>
+                    <span class="testimonial-trust-sep" aria-hidden="true"></span>
                     <span><strong>500+</strong> Businesses Across India</span>
-                    <span class="testimonial-trust-dot">&bull;</span>
-                    <span><span class="testimonial-trust-check">&#10003;</span>Verified Purchases</span>
+                    <span class="testimonial-trust-sep" aria-hidden="true"></span>
+                    <span><span class="testimonial-trust-check" aria-hidden="true">&#10003;</span>Verified Purchases</span>
                 </div>
             </div>
         </div>
@@ -1395,16 +1503,16 @@
                 <div class="testimonial-card">
                     <div class="testimonial-card-top">
                         <div class="testimonial-stars" aria-label="5 out of 5 stars">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                         </div>
-                        <span class="testimonial-verified-badge">&#10003; Verified Buyer</span>
+                        <span class="testimonial-verified-badge"><span class="po-verified-dot" aria-hidden="true">&#10003;</span> Verified Buyer</span>
                     </div>
+                    <span class="testimonial-watermark po-quote-open" aria-hidden="true">&ldquo;</span>
                     <p class="testimonial-quote">"PaperOn thermal rolls give dark, crisp receipts every time with zero paper jams during our evening rush. Highly recommended!"</p>
-                    <span class="testimonial-watermark" aria-hidden="true">&rdquo;</span>
                     <div class="testimonial-author-row">
                         <div class="testimonial-author-info">
                             <span class="testimonial-avatar">S</span>
@@ -1413,25 +1521,26 @@
                                 <p class="testimonial-author-role">Cafe Owner</p>
                             </div>
                         </div>
+                        <span class="testimonial-meta-divider" aria-hidden="true"></span>
                         <span class="testimonial-product-tag">2-Inch Rolls</span>
                     </div>
                 </div>
             </div>
 
             <div class="item">
-                <div class="testimonial-card testimonial-card-featured">
+                <div class="testimonial-card">
                     <div class="testimonial-card-top">
                         <div class="testimonial-stars" aria-label="5 out of 5 stars">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                         </div>
-                        <span class="testimonial-verified-badge">&#10003; Verified Buyer</span>
+                        <span class="testimonial-verified-badge"><span class="po-verified-dot" aria-hidden="true">&#10003;</span> Verified Buyer</span>
                     </div>
+                    <span class="testimonial-watermark po-quote-open" aria-hidden="true">&ldquo;</span>
                     <p class="testimonial-quote">"We rely on PaperOn 72 GSM rolls for both our kitchen KOT printers and billing desks. Consistent quality and fast dispatch!"</p>
-                    <span class="testimonial-watermark" aria-hidden="true">&rdquo;</span>
                     <div class="testimonial-author-row">
                         <div class="testimonial-author-info">
                             <span class="testimonial-avatar">US</span>
@@ -1440,6 +1549,7 @@
                                 <p class="testimonial-author-role">Hotel Sigma</p>
                             </div>
                         </div>
+                        <span class="testimonial-meta-divider" aria-hidden="true"></span>
                         <span class="testimonial-product-tag">72 GSM KOT</span>
                     </div>
                 </div>
@@ -1449,16 +1559,16 @@
                 <div class="testimonial-card">
                     <div class="testimonial-card-top">
                         <div class="testimonial-stars" aria-label="5 out of 5 stars">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                         </div>
-                        <span class="testimonial-verified-badge">&#10003; Verified Buyer</span>
+                        <span class="testimonial-verified-badge"><span class="po-verified-dot" aria-hidden="true">&#10003;</span> Verified Buyer</span>
                     </div>
+                    <span class="testimonial-watermark po-quote-open" aria-hidden="true">&ldquo;</span>
                     <p class="testimonial-quote">"From 57mm billing rolls to shipping labels, PaperOn delivers dependable wholesale quality across all our retail outlets."</p>
-                    <span class="testimonial-watermark" aria-hidden="true">&rdquo;</span>
                     <div class="testimonial-author-row">
                         <div class="testimonial-author-info">
                             <span class="testimonial-avatar">AV</span>
@@ -1467,6 +1577,7 @@
                                 <p class="testimonial-author-role">Retail Store</p>
                             </div>
                         </div>
+                        <span class="testimonial-meta-divider" aria-hidden="true"></span>
                         <span class="testimonial-product-tag">Shipping Labels</span>
                     </div>
                 </div>
@@ -1476,16 +1587,16 @@
                 <div class="testimonial-card">
                     <div class="testimonial-card-top">
                         <div class="testimonial-stars" aria-label="5 out of 5 stars">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                         </div>
-                        <span class="testimonial-verified-badge">&#10003; Verified Buyer</span>
+                        <span class="testimonial-verified-badge"><span class="po-verified-dot" aria-hidden="true">&#10003;</span> Verified Buyer</span>
                     </div>
+                    <span class="testimonial-watermark po-quote-open" aria-hidden="true">&ldquo;</span>
                     <p class="testimonial-quote">"Smooth paper feeding, clear UPI QR print quality, and great bulk pricing for everyday customer billing."</p>
-                    <span class="testimonial-watermark" aria-hidden="true">&rdquo;</span>
                     <div class="testimonial-author-row">
                         <div class="testimonial-author-info">
                             <span class="testimonial-avatar">V</span>
@@ -1494,6 +1605,7 @@
                                 <p class="testimonial-author-role">Salon &amp; Studio</p>
                             </div>
                         </div>
+                        <span class="testimonial-meta-divider" aria-hidden="true"></span>
                         <span class="testimonial-product-tag">57mm Rolls</span>
                     </div>
                 </div>
@@ -1501,15 +1613,31 @@
         </div>
     </div>
 </section>
-<section class="section" id="clients">
-    <div class="container">
+<section class="section po-clients-section" id="clients" aria-label="Our Clients">
+    <div class="po-section-decor" aria-hidden="true">
+        <svg class="po-clients-curve-bl" viewBox="0 0 260 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 40C95 40 168 115 168 220H0V40Z" fill="#F7F7F5"/>
+            <path d="M0 15C120 15 205 105 205 220" stroke="#E9E9E7" stroke-width="1.4"/>
+        </svg>
+        <svg class="po-clients-wave-br" viewBox="0 0 1440 180" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 140C300 105 560 165 920 138C1180 118 1340 72 1440 24V180H0V140Z" fill="#F7F7F5"/>
+            <path d="M900 180C1110 152 1280 95 1440 12V180H900Z" fill="#F0522A" fill-opacity="0.72"/>
+            <path d="M1040 180C1205 155 1335 112 1440 58V180H1040Z" fill="#F0522A"/>
+        </svg>
+    </div>
+
+    <div class="container po-section-content">
         <div class="clients-header">
-            <span class="clients-pill-badge">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                OUR CLIENTS
-            </span>
-            <h2 class="clients-main-heading">Trusted by <span class="text-primary">Businesses Across India</span></h2>
-            <p class="clients-subtitle">Retail chains, cafes, hotels, and logistics teams ordering in bulk</p>
+            <div class="po-eyebrow-wrap">
+                <span class="po-eyebrow-line" aria-hidden="true"></span>
+                <span class="clients-pill-badge po-pill-badge">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    OUR CLIENTS
+                </span>
+                <span class="po-eyebrow-line" aria-hidden="true"></span>
+            </div>
+            <h2 class="clients-main-heading">Trusted by <span class="po-accent-word">Businesses Across India</span></h2>
+            <p class="clients-subtitle">Retail chains, cafes, hotels, and logistics teams count on us.</p>
         </div>
 
         <div class="client-track-wrap">
@@ -1578,11 +1706,11 @@
         </div>
 
         <div class="clients-trust-line">
-            <span>500+ Active Business Accounts</span>
-            <span class="clients-trust-dot">&bull;</span>
-            <span>Repeat Bulk Orders</span>
-            <span class="clients-trust-dot">&bull;</span>
-            <span>Pan-India Dispatch</span>
+            <span class="po-client-benefit"><span class="po-benefit-check" aria-hidden="true">&#10003;</span>100% Genuine Products</span>
+            <span class="clients-trust-sep" aria-hidden="true"></span>
+            <span class="po-client-benefit"><span class="po-benefit-check" aria-hidden="true">&#10003;</span>Prompt Bulk Orders</span>
+            <span class="clients-trust-sep" aria-hidden="true"></span>
+            <span class="po-client-benefit"><span class="po-benefit-check" aria-hidden="true">&#10003;</span>Pan India Dispatch</span>
         </div>
     </div>
 </section>

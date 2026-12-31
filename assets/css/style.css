@@ -3820,7 +3820,6 @@ select:focus-visible,
 #use_cases .uc-card:hover,
 .po-apps-overlay .po-overlay-card:hover,
 #products .card:hover,
-#b2b-benefits .b2b-benefit-card:hover,
 .testimonial-card:hover {
     border-color: rgba(240, 82, 42, 0.45) !important;
     box-shadow: 0 14px 30px rgba(32, 43, 58, 0.09);
@@ -4066,26 +4065,7 @@ footer.footer .footer-contact-badge i {
     box-shadow: 0 14px 30px rgba(32, 43, 58, 0.10);
 }
 
-/* 9f. Benefits Row: Soft orange background + solid orange icons with white symbols */
-#b2b-benefits {
-    background-color: #FFF5F2;
-    border-top: 1px solid #FED7CC;
-    border-bottom: 1px solid #FED7CC;
-}
-
-#b2b-benefits .b2b-benefit-card .b2b-benefit-icon,
-#b2b-benefits .b2b-benefit-orange .b2b-benefit-icon,
-#b2b-benefits .b2b-benefit-slate .b2b-benefit-icon {
-    background-color: #F0522A;
-    color: #FFFFFF;
-    box-shadow: 0 6px 14px rgba(240, 82, 42, 0.25);
-}
-
-#b2b-benefits .b2b-benefit-card .b2b-benefit-icon svg,
-#b2b-benefits .b2b-benefit-orange .b2b-benefit-icon svg,
-#b2b-benefits .b2b-benefit-slate .b2b-benefit-icon svg {
-    stroke: #FFFFFF;
-}
+/* 9f. Benefits Row styles moved to unified PaperOn B2B Redesign block at end of file */
 
 /* 10. Product Names Full Display & Mobile Layout */
 #products .product-title {
@@ -4271,18 +4251,38 @@ footer.footer .footer-contact-badge i {
 
 
 /* ==========================================================================
-   High-Contrast B2B Sections — How Ordering Works, Size Guide & FAQ
+   Reference-Exact 3 Sections — How Ordering Works, Size Guide & FAQ
+   Strictly uses: #F0522A, #FFFFFF, #F7F7F5, #242424, #707070, #E9E9E7
    ========================================================================== */
 
-.b2b-steps-section,
-.b2b-size-guide-section,
-.b2b-faq-section {
-    padding-top: clamp(40px, 4.5vw, 56px);
-    padding-bottom: clamp(40px, 4.5vw, 56px);
+.b2b-unified-showcase {
+    position: relative;
+    background-color: #F7F7F5;
+    overflow: hidden;
+}
+
+.b2b-unified-showcase .b2b-steps-section,
+.b2b-unified-showcase .b2b-size-guide-section,
+.b2b-unified-showcase .b2b-faq-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.b2b-section-inner {
+    position: relative;
+    z-index: 2;
+}
+
+.b2b-bg-decor {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
 }
 
 .b2b-section-header {
-    margin-bottom: clamp(24px, 3vw, 36px);
+    margin-bottom: 34px;
 }
 
 .b2b-eyebrow-wrap {
@@ -4290,13 +4290,13 @@ footer.footer .footer-contact-badge i {
     align-items: center;
     justify-content: center;
     gap: 14px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
 }
 
 .b2b-eyebrow-line {
-    width: 48px;
+    width: 62px;
     height: 1px;
-    background-color: rgba(240, 82, 42, 0.35);
+    background-color: rgba(240, 82, 42, 0.45);
     flex-shrink: 0;
 }
 
@@ -4304,40 +4304,69 @@ footer.footer .footer-contact-badge i {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background-color: #FFF2EE;
-    border: 1px solid #F0522A;
-    color: #D9431E;
+    background-color: #FFFFFF;
+    border: 1px solid rgba(240, 82, 42, 0.55);
+    color: #242424;
     font-size: 11.5px;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    padding: 5px 16px;
+    padding: 6px 18px;
     border-radius: 9999px;
     line-height: 1.25;
+    white-space: nowrap;
 }
 
 .b2b-section-heading {
     font-family: var(--font-heading);
-    font-size: clamp(26px, 3vw, 40px);
+    font-size: clamp(28px, 3vw, 40px);
     font-weight: 700;
-    line-height: 1.2;
+    line-height: 1.16;
     color: #242424;
     margin: 0;
 }
 
-.b2b-section-subtitle {
-    font-size: 15px;
-    line-height: 1.6;
-    color: #707070;
-    margin: 10px auto 0;
-    max-width: 600px;
+.b2b-heading-accent {
+    color: #F0522A;
 }
 
-/* 01 / How Ordering Works */
+.b2b-section-subtitle {
+    font-size: 15px;
+    line-height: 1.55;
+    color: #707070;
+    margin: 10px auto 0;
+    max-width: 580px;
+}
+
+/* Section 02 — How Ordering Works (01 / HOW ORDERING WORKS) */
 .b2b-steps-section {
     background-color: #F7F7F5;
-    border-top: 1px solid #E9E9E7;
-    border-bottom: 1px solid #E9E9E7;
+    padding: 46px 0 88px;
+}
+
+.b2b-steps-dots-bl {
+    position: absolute;
+    top: 32px;
+    left: 28px;
+    width: 82px;
+    height: auto;
+}
+
+.b2b-steps-peach-r {
+    position: absolute;
+    top: 12px;
+    right: 0;
+    width: 240px;
+    height: auto;
+}
+
+.b2b-decor-wave-steps {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 76px;
 }
 
 .b2b-steps-row {
@@ -4345,22 +4374,39 @@ footer.footer .footer-contact-badge i {
     align-items: stretch;
     justify-content: center;
     gap: 12px;
+    max-width: 1180px;
+    margin: 0 auto;
 }
 
 .b2b-step-card {
+    position: relative;
     flex: 1 1 0;
     min-width: 0;
     background-color: #FFFFFF;
-    border: 1px solid #E9E9E7;
-    border-radius: 14px;
+    border: 1.5px solid #E9E9E7;
+    border-radius: 16px;
     padding: 18px 16px;
+    overflow: visible;
     display: flex;
     align-items: center;
-    gap: 14px;
-    box-shadow: 0 4px 16px rgba(36, 36, 36, 0.05);
+    gap: 12px;
+    box-shadow: 0 10px 26px rgba(36, 36, 36, 0.06);
+    transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 280ms ease,
+                box-shadow 360ms cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 640ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.b2b-step-card:hover {
+    border-color: #F0522A;
+    box-shadow: 0 20px 40px rgba(240, 82, 42, 0.18), 0 6px 16px rgba(36, 36, 36, 0.08);
+    transform: translateY(-10px) scale(1.02);
+    z-index: 2;
 }
 
 .b2b-step-circle {
+    position: relative;
+    z-index: 2;
     width: 46px;
     height: 46px;
     border-radius: 50%;
@@ -4370,6 +4416,16 @@ footer.footer .footer-contact-badge i {
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
+    box-shadow: 0 6px 14px rgba(240, 82, 42, 0.24);
+    transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1),
+                background-color 280ms ease,
+                box-shadow 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.b2b-step-card:hover .b2b-step-circle {
+    transform: scale(1.18) rotate(8deg);
+    background-color: #D9431E;
+    box-shadow: 0 0 0 10px rgba(240, 82, 42, 0.16), 0 0 0 20px rgba(240, 82, 42, 0.07);
 }
 
 .b2b-step-circle svg {
@@ -4377,16 +4433,19 @@ footer.footer .footer-contact-badge i {
 }
 
 .b2b-step-content {
+    position: relative;
+    z-index: 1;
     min-width: 0;
 }
 
 .b2b-step-title {
     font-family: var(--font-heading);
-    font-size: 15.5px;
+    font-size: 14.5px;
     font-weight: 700;
     line-height: 1.3;
     color: #242424;
     margin: 0 0 3px;
+    white-space: nowrap;
 }
 
 .b2b-step-num {
@@ -4395,154 +4454,222 @@ footer.footer .footer-contact-badge i {
 
 .b2b-step-desc {
     font-size: 13px;
-    line-height: 1.45;
+    line-height: 1.4;
     color: #707070;
     margin: 0;
+}
+
+@keyframes arrowFlow {
+    0%, 100% {
+        transform: translateX(0);
+        opacity: 0.55;
+    }
+    50% {
+        transform: translateX(6px);
+        opacity: 1;
+    }
 }
 
 .b2b-step-arrow {
     flex: 0 0 auto;
     align-self: center;
     color: #F0522A;
-    font-size: 20px;
+    font-size: 19px;
     font-weight: 700;
     line-height: 1;
     user-select: none;
+    animation: arrowFlow 1.6s ease-in-out infinite;
+    will-change: transform, opacity;
 }
 
-@media screen and (max-width: 991.98px) {
-    .b2b-steps-row {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
-    }
-
-    .b2b-step-arrow {
-        display: none;
-    }
+.b2b-step-arrow:nth-of-type(2) {
+    animation-delay: 0.25s;
 }
 
-@media screen and (max-width: 575.98px) {
-    .b2b-eyebrow-wrap {
-        gap: 8px;
-    }
-
-    .b2b-eyebrow-line {
-        width: 14px;
-    }
-
-    .b2b-pill-eyebrow {
-        font-size: 10.5px;
-        letter-spacing: 0.06em;
-        padding: 5px 12px;
-        white-space: nowrap;
-    }
-
-    .b2b-steps-row {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
-
-    .b2b-step-card {
-        padding: 16px;
-    }
+.b2b-step-arrow:nth-of-type(3) {
+    animation-delay: 0.5s;
 }
 
-/* 02 / Size Guide */
+/* Section 03 — Size Guide (02 / SIZE GUIDE — Compact Transparent Editorial Over Roll Photo) */
 .b2b-size-guide-section {
-    background-color: #FFFFFF;
+    position: relative;
+    background-color: #F7F7F5;
+    background-image: url('../images/size-guide-rolls-bg.webp');
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    padding: 46px 0 54px;
 }
 
-.b2b-size-table-wrap {
-    background-color: #FFFFFF;
-    border: 1px solid #E9E9E7;
+#size-guide.b2b-size-guide-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: radial-gradient(
+        ellipse 62% 80% at 50% 56%,
+        rgba(247, 247, 245, 0.78) 0%,
+        rgba(247, 247, 245, 0.50) 56%,
+        rgba(247, 247, 245, 0) 100%
+    );
+}
+
+.b2b-size-header {
+    margin-bottom: 20px;
+}
+
+#size-guide .b2b-eyebrow-wrap {
+    margin-bottom: 8px;
+}
+
+.b2b-size-header .b2b-pill-eyebrow {
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+.b2b-size-heading {
+    font-size: clamp(26px, 2.8vw, 38px);
+    line-height: 1.14;
+    letter-spacing: -0.015em;
+    color: #242424;
+    text-shadow: 0 1px 10px rgba(255, 255, 255, 0.85);
+}
+
+.b2b-size-subtitle {
+    max-width: 470px;
+    margin-top: 6px;
+    font-size: 14.5px;
+    line-height: 1.48;
+    color: #707070;
+    font-weight: 500;
+    text-shadow: 0 1px 8px rgba(255, 255, 255, 0.9);
+}
+
+#size-guide .b2b-size-table-wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.72);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.88);
     border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 4px 16px rgba(36, 36, 36, 0.04);
+    box-shadow: 0 18px 44px rgba(36, 36, 36, 0.11);
 }
 
-.b2b-size-table {
+#size-guide .table-responsive,
+#size-guide .b2b-size-table,
+#size-guide .b2b-size-table thead,
+#size-guide .b2b-size-table tbody,
+#size-guide .b2b-size-table tr,
+#size-guide .table.b2b-size-table > thead > tr > th,
+#size-guide .table.b2b-size-table > tbody > tr > td {
+    background: transparent;
+    background-color: transparent;
+}
+
+#size-guide .b2b-size-table {
     --bs-table-bg: transparent;
+    --bs-table-striped-bg: transparent;
+    --bs-table-accent-bg: transparent;
+    --bs-table-hover-bg: transparent;
     color: #242424;
     font-size: 14.5px;
+    line-height: 1.45;
     border-collapse: collapse;
     min-width: 640px;
 }
 
-.b2b-size-table thead th {
-    background-color: #F0522A !important;
-    color: #FFFFFF !important;
+#size-guide .table.b2b-size-table > thead > tr > th {
+    color: #F0522A;
     font-family: var(--font-heading);
-    font-size: 14px;
+    font-size: 14.5px;
     font-weight: 700;
-    padding: 15px 20px;
-    border-bottom: 1px solid #D9431E;
+    letter-spacing: 0.005em;
+    padding: 15px 22px;
+    border-top: 0;
+    border-bottom: 1px solid rgba(233, 233, 231, 0.9);
     white-space: nowrap;
 }
 
-.b2b-size-table tbody td {
+#size-guide .table.b2b-size-table > tbody > tr > td {
     color: #242424;
-    padding: 15px 20px;
-    border-bottom: 1px solid #E9E9E7;
+    font-weight: 500;
+    padding: 13px 22px;
+    border-bottom: 1px solid rgba(233, 233, 231, 0.85);
     vertical-align: middle;
 }
 
-.b2b-size-table tbody tr:nth-child(odd) td {
-    background-color: #FFFFFF !important;
-}
-
-.b2b-size-table tbody tr:nth-child(even) td {
-    background-color: #F7F7F5 !important;
-}
-
-.b2b-size-table tbody tr:last-child td {
+#size-guide .table.b2b-size-table > tbody > tr:last-child > td {
     border-bottom: 0;
 }
 
-.b2b-size-table tbody td:first-child {
+#size-guide .b2b-size-table tbody td:first-child {
     font-weight: 700;
     color: #242424;
     white-space: nowrap;
     text-align: left;
 }
 
-.b2b-size-table tbody td:nth-child(2),
-.b2b-size-table tbody td:nth-child(3),
-.b2b-size-table tbody td:nth-child(4) {
+#size-guide .b2b-size-table tbody td:nth-child(2),
+#size-guide .b2b-size-table tbody td:nth-child(3),
+#size-guide .b2b-size-table tbody td:nth-child(4) {
     white-space: nowrap;
 }
 
-@media screen and (max-width: 767.98px) {
-    .b2b-size-table {
-        font-size: 13.5px;
-    }
-
-    .b2b-size-table thead th,
-    .b2b-size-table tbody td {
-        padding: 12px 14px;
-    }
-}
-
-/* 03 / Frequently Asked Questions */
+/* Section 04 — Frequently Asked Questions (03 / FREQUENTLY ASKED QUESTIONS) */
 .b2b-faq-section {
     background-color: #F7F7F5;
-    border-top: 1px solid #E9E9E7;
+    padding: 40px 0 112px;
+}
+
+.b2b-decor-qmark {
+    position: absolute;
+    left: 3%;
+    bottom: 64px;
+    width: 146px;
+    height: auto;
+}
+
+.b2b-faq-dots-mr {
+    position: absolute;
+    top: 42%;
+    right: 26px;
+    width: 78px;
+    height: auto;
+}
+
+.b2b-faq-circle-r {
+    position: absolute;
+    top: 24px;
+    right: -12px;
+    width: 165px;
+    height: auto;
+}
+
+.b2b-decor-wave-faq {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 185px;
 }
 
 .b2b-faq-accordion {
-    max-width: 900px;
+    max-width: 820px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     gap: 12px;
 }
 
-.b2b-faq-accordion .accordion-item {
+.b2b-faq-accordion.accordion > .accordion-item {
     background-color: #FFFFFF;
     border: 1px solid #E9E9E7;
-    border-radius: 14px !important;
+    border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 3px 12px rgba(36, 36, 36, 0.04);
+    box-shadow: 0 8px 22px rgba(36, 36, 36, 0.055);
 }
 
 .b2b-faq-accordion .accordion-button {
@@ -4551,8 +4678,8 @@ footer.footer .footer-contact-badge i {
     font-family: var(--font-heading);
     font-size: 15.5px;
     font-weight: 600;
-    line-height: 1.45;
-    padding: 16px 20px;
+    line-height: 1.4;
+    padding: 15px 22px;
     min-height: 58px;
     display: flex;
     align-items: center;
@@ -4582,10 +4709,10 @@ footer.footer .footer-contact-badge i {
 }
 
 .b2b-faq-accordion .accordion-button::after {
-    width: 26px;
-    height: 26px;
+    width: 24px;
+    height: 24px;
     flex-shrink: 0;
-    background-size: 26px 26px;
+    background-size: 24px 24px;
     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23242424' stroke-width='2.2' stroke-linecap='round'%3e%3cpath d='M12 6v12M6 12h12'/%3e%3c/svg%3e");
     transition: transform 200ms ease;
 }
@@ -4613,25 +4740,141 @@ footer.footer .footer-contact-badge i {
 }
 
 .b2b-faq-accordion .accordion-body {
-    background-color: #FFF2EE;
+    background-color: rgba(240, 82, 42, 0.09);
+    border: 1px solid rgba(240, 82, 42, 0.16);
     color: #242424;
     font-size: 14.5px;
-    line-height: 1.65;
-    margin: 0 18px 16px;
-    padding: 14px 18px;
+    line-height: 1.55;
+    margin: 0 22px 16px;
+    padding: 13px 18px;
     border-radius: 10px;
 }
 
+@media screen and (max-width: 991.98px) {
+    .b2b-steps-row {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .b2b-step-arrow {
+        display: none;
+    }
+
+    .b2b-size-guide-section {
+        padding: 38px 0 46px;
+        background-position: center center;
+    }
+
+    #size-guide.b2b-size-guide-section::before {
+        background: radial-gradient(
+            ellipse 76% 84% at 50% 54%,
+            rgba(247, 247, 245, 0.84) 0%,
+            rgba(247, 247, 245, 0.56) 62%,
+            rgba(247, 247, 245, 0) 100%
+        );
+    }
+
+    .b2b-steps-dots-bl,
+    .b2b-faq-dots-mr {
+        display: none;
+    }
+
+    .b2b-decor-qmark {
+        width: 90px;
+        bottom: 42px;
+    }
+}
+
+@media screen and (max-width: 767.98px) {
+    .b2b-unified-showcase .b2b-steps-section {
+        padding: 36px 0 62px;
+    }
+
+    .b2b-unified-showcase .b2b-size-guide-section {
+        padding: 32px 0 40px;
+        background-position: center center;
+    }
+
+    #size-guide.b2b-size-guide-section::before {
+        background: radial-gradient(
+            ellipse 90% 88% at 50% 54%,
+            rgba(247, 247, 245, 0.88) 0%,
+            rgba(247, 247, 245, 0.68) 65%,
+            rgba(247, 247, 245, 0.25) 100%
+        );
+    }
+
+    .b2b-unified-showcase .b2b-faq-section {
+        padding: 32px 0 78px;
+    }
+
+    .b2b-section-header {
+        margin-bottom: 18px;
+    }
+
+    #size-guide .b2b-size-table {
+        font-size: 13.5px;
+    }
+
+    #size-guide .table.b2b-size-table > thead > tr > th,
+    #size-guide .table.b2b-size-table > tbody > tr > td {
+        padding: 11px 14px;
+    }
+
+    .b2b-decor-wave-faq {
+        height: 115px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .b2b-step-card:hover {
+        transform: none;
+    }
+}
+
 @media screen and (max-width: 575.98px) {
-    .b2b-faq-accordion .accordion-button {
-        padding: 14px 14px;
+    .b2b-eyebrow-wrap {
+        gap: 8px;
+    }
+
+    .b2b-eyebrow-line {
+        width: 14px;
+    }
+
+    .b2b-pill-eyebrow {
+        font-size: 10.5px;
+        letter-spacing: 0.06em;
+        padding: 4px 12px;
+    }
+
+    .b2b-steps-row {
+        grid-template-columns: 1fr;
         gap: 10px;
-        font-size: 14.5px;
+    }
+
+    .b2b-decor-blob-tl {
+        width: 130px;
+    }
+
+    .b2b-decor-roll-tr,
+    .b2b-decor-qmark {
+        display: none;
+    }
+
+    .b2b-decor-wave-faq {
+        height: 85px;
+    }
+
+    .b2b-faq-accordion .accordion-button {
+        padding: 12px 14px;
+        gap: 10px;
+        font-size: 14px;
     }
 
     .b2b-faq-accordion .accordion-body {
-        margin: 0 14px 14px;
-        padding: 12px 14px;
+        margin: 0 14px 12px;
+        padding: 10px 12px;
         font-size: 13.5px;
     }
 }
@@ -4640,5 +4883,847 @@ footer.footer .footer-contact-badge i {
     .b2b-faq-accordion .accordion-button,
     .b2b-faq-accordion .accordion-button::after {
         transition: none !important;
+    }
+}
+
+
+/* ==========================================================================
+   Reference-Matched Testimonials (#testimonial) & Our Clients (#clients)
+   Uses ONLY: #F0522A, #FFFFFF, #F7F7F5, #242424, #707070, #E9E9E7
+   ========================================================================== */
+
+#testimonial.po-testimonial-section,
+#clients.po-clients-section {
+    position: relative;
+    overflow: hidden;
+}
+
+#testimonial .po-section-decor,
+#clients .po-section-decor {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+#testimonial .po-section-content,
+#clients .po-section-content {
+    position: relative;
+    z-index: 2;
+}
+
+#testimonial .po-eyebrow-wrap,
+#clients .po-eyebrow-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+#testimonial .po-eyebrow-line,
+#clients .po-eyebrow-line {
+    width: 56px;
+    height: 1px;
+    background-color: rgba(240, 82, 42, 0.45);
+    flex-shrink: 0;
+}
+
+#testimonial .po-pill-badge,
+#clients .po-pill-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background-color: #FFFFFF;
+    border: 1px solid rgba(240, 82, 42, 0.55);
+    color: #242424;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 5px 16px;
+    border-radius: 9999px;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
+#testimonial .po-pill-badge svg,
+#clients .po-pill-badge svg {
+    color: #F0522A;
+    flex-shrink: 0;
+}
+
+#testimonial .po-accent-word,
+#clients .po-accent-word {
+    color: #F0522A;
+}
+
+/* --- Testimonials Section --- */
+#testimonial.po-testimonial-section {
+    background-color: #F7F7F5;
+    padding-top: 44px;
+    padding-bottom: 72px;
+}
+
+#testimonial .po-testi-blob-tl {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 230px;
+    height: auto;
+}
+
+#testimonial .po-testi-dots-tr {
+    position: absolute;
+    top: 22px;
+    right: 3%;
+    width: 110px;
+    height: auto;
+}
+
+#testimonial .po-testi-circle-r {
+    position: absolute;
+    right: 0;
+    top: 38%;
+    width: 150px;
+    height: auto;
+}
+
+#testimonial .po-testi-bottom-curve {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 78px;
+}
+
+#testimonial .testimonial-main-heading {
+    color: #242424;
+    font-family: var(--font-heading);
+    font-size: clamp(26px, 2.9vw, 38px);
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 4px 0 0;
+}
+
+#testimonial .testimonial-trust-bar {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E9E7;
+    border-radius: 9999px;
+    padding: 8px 22px;
+    margin: 14px auto 22px;
+    box-shadow: 0 4px 14px rgba(36, 36, 36, 0.05);
+    color: #242424;
+    font-size: 13.5px;
+    gap: 10px 14px;
+}
+
+#testimonial .po-trust-sub {
+    color: #707070;
+    font-weight: 400;
+}
+
+#testimonial .testimonial-trust-stars {
+    color: #F0522A;
+    gap: 2px;
+}
+
+#testimonial .testimonial-trust-sep {
+    width: 1px;
+    height: 16px;
+    background-color: #E9E9E7;
+    display: inline-block;
+}
+
+#testimonial .testimonial-trust-check {
+    color: #F0522A;
+    font-weight: 700;
+    margin-right: 5px;
+}
+
+#testimonial .testimonial-slider .owl-stage-outer {
+    padding: 10px 0 18px;
+}
+
+#testimonial .testimonial-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E9E7 !important;
+    border-radius: 14px;
+    padding: 20px 22px 18px;
+    box-shadow: 0 6px 22px rgba(36, 36, 36, 0.06);
+}
+
+#testimonial .testimonial-card:hover {
+    border-color: rgba(240, 82, 42, 0.45) !important;
+    box-shadow: 0 12px 26px rgba(36, 36, 36, 0.09);
+}
+
+#testimonial .testimonial-stars {
+    color: #F0522A;
+    gap: 2px;
+}
+
+#testimonial .po-verified-dot {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #15803D;
+    color: #FFFFFF;
+    font-size: 9.5px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#testimonial .po-quote-open {
+    color: #F7F7F5;
+    left: 16px;
+    right: auto;
+    top: 44px;
+    bottom: auto;
+    font-size: 64px;
+}
+
+#testimonial .testimonial-quote {
+    color: #242424;
+    font-size: 14px;
+    line-height: 1.58;
+    margin: 14px 0 18px;
+}
+
+#testimonial .testimonial-author-row {
+    border-top: 1px solid #E9E9E7;
+    padding-top: 12px;
+    flex-wrap: nowrap;
+    gap: 10px;
+}
+
+#testimonial .testimonial-avatar {
+    width: 38px;
+    height: 38px;
+    background-color: rgba(240, 82, 42, 0.14);
+    color: #F0522A;
+    font-size: 14px;
+}
+
+#testimonial .testimonial-author-name {
+    color: #242424;
+    font-size: 14px;
+    line-height: 1.25;
+}
+
+#testimonial .testimonial-author-role {
+    color: #707070;
+    font-size: 12px;
+    margin-top: 1px;
+}
+
+#testimonial .testimonial-meta-divider {
+    width: 1px;
+    height: 26px;
+    background-color: #E9E9E7;
+    flex-shrink: 0;
+}
+
+#testimonial .testimonial-product-tag {
+    background-color: transparent;
+    color: #707070;
+    font-size: 12.5px;
+    font-weight: 500;
+    padding: 0;
+    border-radius: 0;
+}
+
+#testimonial .testimonial-slider.owl-theme .owl-prev,
+#testimonial .testimonial-slider.owl-theme .owl-next {
+    background: #FFFFFF !important;
+    border: 1px solid #E9E9E7 !important;
+    color: #F0522A !important;
+    box-shadow: 0 4px 12px rgba(36, 36, 36, 0.08);
+    width: 38px;
+    height: 38px;
+}
+
+#testimonial .testimonial-slider.owl-theme .owl-nav [class*=owl-]:hover {
+    background: #F0522A !important;
+    border-color: #F0522A !important;
+    color: #FFFFFF !important;
+}
+
+#testimonial .testimonial-slider.owl-theme .owl-dots {
+    margin-top: 4px;
+}
+
+#testimonial .testimonial-slider.owl-theme .owl-dots .owl-dot span {
+    background: #E9E9E7;
+    width: 8px;
+    height: 7px;
+}
+
+#testimonial .testimonial-slider.owl-theme .owl-dots .owl-dot.active span {
+    background: #F0522A;
+    width: 24px;
+    height: 7px;
+}
+
+/* --- Our Clients Section --- */
+#clients.po-clients-section {
+    background-color: #FFFFFF;
+    padding-top: 26px;
+    padding-bottom: 58px;
+}
+
+#clients .po-clients-curve-bl {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 220px;
+    height: auto;
+}
+
+#clients .po-clients-wave-br {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 120px;
+}
+
+#clients .clients-header {
+    text-align: center;
+    border-left: 0;
+    padding-left: 0;
+    margin-bottom: 22px;
+}
+
+#clients .clients-main-heading {
+    color: #242424;
+    font-family: var(--font-heading);
+    font-size: clamp(26px, 2.9vw, 38px);
+    font-weight: 700;
+    line-height: 1.18;
+    margin: 4px 0 8px;
+}
+
+#clients .clients-subtitle {
+    color: #707070;
+    font-size: 14.5px;
+    margin: 0 auto;
+    max-width: 580px;
+}
+
+#clients .client-item {
+    height: 86px;
+}
+
+#clients .client-logo {
+    max-height: 76px;
+}
+
+#clients .clients-trust-line {
+    margin-top: 20px;
+    gap: 10px 18px;
+    color: #242424;
+    font-size: 13.5px;
+    font-weight: 500;
+}
+
+#clients .po-client-benefit {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+#clients .po-benefit-check {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #F0522A;
+    color: #FFFFFF;
+    font-size: 10.5px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+#clients .clients-trust-sep {
+    width: 1px;
+    height: 15px;
+    background-color: #E9E9E7;
+    display: inline-block;
+}
+
+@media screen and (max-width: 991.98px) {
+    #testimonial.po-testimonial-section {
+        padding-top: 38px;
+        padding-bottom: 60px;
+    }
+
+    #testimonial .po-testi-dots-tr,
+    #testimonial .po-testi-circle-r {
+        opacity: 0.55;
+    }
+}
+
+@media screen and (max-width: 575.98px) {
+    #testimonial .po-eyebrow-wrap,
+    #clients .po-eyebrow-wrap {
+        gap: 8px;
+    }
+
+    #testimonial .po-eyebrow-line,
+    #clients .po-eyebrow-line {
+        width: 16px;
+    }
+
+    #testimonial .po-pill-badge,
+    #clients .po-pill-badge {
+        font-size: 10.5px;
+        padding: 4px 12px;
+    }
+
+    #testimonial .testimonial-trust-bar {
+        border-radius: 14px;
+        padding: 10px 14px;
+        gap: 6px 10px;
+        font-size: 12.5px;
+    }
+
+    #testimonial .testimonial-trust-sep,
+    #clients .clients-trust-sep {
+        display: none;
+    }
+
+    #testimonial .po-testi-blob-tl {
+        width: 130px;
+    }
+
+    #testimonial .po-testi-dots-tr,
+    #testimonial .po-testi-circle-r,
+    #clients .po-clients-curve-bl {
+        display: none;
+    }
+
+    #testimonial .po-testi-bottom-curve {
+        height: 46px;
+    }
+
+    #clients .po-clients-wave-br {
+        height: 70px;
+    }
+
+    #clients.po-clients-section {
+        padding-top: 24px;
+        padding-bottom: 48px;
+    }
+
+    #clients .clients-trust-line {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+/* ==========================================================================
+   Unified PaperOn B2B Premium Redesign (Sections A, B & Clients Dividers)
+   Strict palette: #F0522A, #FFFFFF, #F7F7F5, #242424, #707070, #E9E9E7
+   ========================================================================== */
+
+/* A. Top Announcement / Custom Quote Banner */
+#products .products-custom-banner {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E9E7;
+    border-radius: 16px;
+    padding: 16px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    box-shadow: 0 6px 22px rgba(36, 36, 36, 0.05);
+}
+
+#products .products-custom-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background-color: #F0522A;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 6px 14px rgba(240, 82, 42, 0.22);
+}
+
+#products .products-custom-copy {
+    flex: 1 1 340px;
+}
+
+#products .products-custom-title {
+    color: #242424;
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0 0 3px;
+}
+
+#products .products-custom-desc {
+    color: #707070;
+    font-size: 13.5px;
+    line-height: 1.45;
+    margin: 0;
+}
+
+#products .products-custom-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#products .products-custom-actions .btn {
+    border-radius: 9999px;
+    padding: 10px 20px;
+    font-size: 13.5px;
+    font-weight: 600;
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#products .products-custom-actions .btn-dark {
+    background-color: #242424;
+    border-color: #242424;
+    color: #FFFFFF;
+}
+
+#products .products-custom-actions .btn-primary {
+    background-color: #F0522A;
+    border-color: #F0522A;
+    color: #FFFFFF;
+}
+
+/* B. Business Benefits — Four Cards (Why Choose PaperOn) */
+#b2b-benefits.b2b-benefits-section {
+    position: relative;
+    overflow: hidden;
+    background-color: #F7F7F5;
+    border-top: 1px solid #E9E9E7;
+    border-bottom: 0;
+    padding: 62px 0 64px;
+}
+
+#b2b-benefits .b2b-benefits-blob-tl {
+    position: absolute;
+    top: -18px;
+    left: -26px;
+    width: 245px;
+    height: auto;
+}
+
+#b2b-benefits .b2b-benefits-blob-tr {
+    position: absolute;
+    top: -10px;
+    right: -20px;
+    width: 205px;
+    height: auto;
+}
+
+#b2b-benefits .b2b-benefits-dots-tr {
+    position: absolute;
+    top: 26px;
+    right: 28px;
+    width: 108px;
+    height: auto;
+}
+
+#b2b-benefits .b2b-benefits-wave-bottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 78px;
+}
+
+#b2b-benefits .b2b-pill-with-icon {
+    gap: 6px;
+}
+
+#b2b-benefits .b2b-section-header {
+    margin-bottom: 50px;
+}
+
+#b2b-benefits .b2b-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+#b2b-benefits .b2b-benefit-card {
+    position: relative;
+    background-color: #FFFFFF;
+    border: 1.5px solid #E9E9E7;
+    border-radius: 18px;
+    padding: 0 22px 26px;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(36, 36, 36, 0.06);
+    transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 280ms ease,
+                box-shadow 360ms cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 640ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#b2b-benefits .b2b-benefit-card::before {
+    display: none;
+}
+
+#b2b-benefits .b2b-benefit-card:hover {
+    border-color: #F0522A;
+    box-shadow: 0 20px 40px rgba(240, 82, 42, 0.18), 0 6px 16px rgba(36, 36, 36, 0.08);
+    transform: translateY(-10px) scale(1.02);
+    z-index: 2;
+}
+
+#b2b-benefits .b2b-benefit-card .b2b-benefit-icon {
+    position: relative;
+    z-index: 2;
+    width: 58px;
+    height: 58px;
+    margin-top: -29px;
+    margin-bottom: 14px;
+    border-radius: 50%;
+    border: 4px solid #FFFFFF;
+    background-color: #F0522A;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 8px 20px rgba(240, 82, 42, 0.30);
+    transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1),
+                background-color 280ms ease,
+                box-shadow 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#b2b-benefits .b2b-benefit-card:hover .b2b-benefit-icon {
+    transform: scale(1.18) rotate(8deg);
+    background-color: #D9431E;
+    box-shadow: 0 0 0 10px rgba(240, 82, 42, 0.16), 0 0 0 20px rgba(240, 82, 42, 0.07);
+}
+
+#b2b-benefits .b2b-benefit-card .b2b-benefit-icon svg {
+    stroke: #FFFFFF;
+}
+
+#b2b-benefits .b2b-benefit-card .b2b-benefit-badge,
+#b2b-benefits .b2b-benefit-card .b2b-benefit-title,
+#b2b-benefits .b2b-benefit-card .b2b-benefit-subtitle {
+    position: relative;
+    z-index: 1;
+}
+
+/* Shared Heavy Card Hover FX (Diagonal Shimmer Sweep + Bottom Accent Bar) */
+.b2b-card-fx-surface {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.b2b-card-fx-surface::before {
+    content: "";
+    position: absolute;
+    top: -35%;
+    left: -80%;
+    width: 56%;
+    height: 170%;
+    background: linear-gradient(90deg, rgba(240, 82, 42, 0) 0%, rgba(240, 82, 42, 0.12) 50%, rgba(240, 82, 42, 0) 100%);
+    transform: translateX(0) skewX(-20deg);
+    transition: transform 680ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+}
+
+.b2b-benefit-card:hover .b2b-card-fx-surface::before,
+.b2b-step-card:hover .b2b-card-fx-surface::before {
+    transform: translateX(430%) skewX(-20deg);
+}
+
+.b2b-card-fx-surface::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    width: 0%;
+    background: linear-gradient(90deg, #F0522A 0%, #FF7A52 100%);
+    transition: width 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.b2b-benefit-card:hover .b2b-card-fx-surface::after,
+.b2b-step-card:hover .b2b-card-fx-surface::after {
+    width: 100%;
+}
+
+/* Staggered Scroll-Reveal Entrance States */
+#b2b-benefits .b2b-benefit-card.po-reveal-pending,
+#how-ordering-works .b2b-step-card.po-reveal-pending {
+    opacity: 0;
+    transform: translateY(36px) scale(0.96);
+}
+
+#b2b-benefits .b2b-benefit-card.po-reveal-pending.is-revealed,
+#how-ordering-works .b2b-step-card.po-reveal-pending.is-revealed {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+#b2b-benefits .b2b-benefit-card.po-reveal-pending.is-revealed:hover,
+#how-ordering-works .b2b-step-card.po-reveal-pending.is-revealed:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #b2b-benefits .b2b-benefit-card,
+    #how-ordering-works .b2b-step-card,
+    #b2b-benefits .b2b-benefit-icon,
+    #how-ordering-works .b2b-step-circle,
+    .b2b-card-fx-surface::before,
+    .b2b-card-fx-surface::after {
+        transition: none;
+    }
+
+    .b2b-step-arrow {
+        animation: none;
+        opacity: 1;
+    }
+
+    #b2b-benefits .b2b-benefit-card.po-reveal-pending,
+    #how-ordering-works .b2b-step-card.po-reveal-pending {
+        opacity: 1;
+        transform: none;
+    }
+
+    #b2b-benefits .b2b-benefit-card:hover,
+    #how-ordering-works .b2b-step-card:hover,
+    #b2b-benefits .b2b-benefit-card:hover .b2b-benefit-icon,
+    #how-ordering-works .b2b-step-card:hover .b2b-step-circle {
+        transform: none;
+    }
+}
+
+#b2b-benefits .b2b-benefit-card .b2b-benefit-badge {
+    background-color: transparent;
+    color: #242424;
+    font-family: var(--font-heading);
+    font-size: 17.5px;
+    font-weight: 700;
+    line-height: 1.3;
+    padding: 0;
+    margin: 0 0 6px;
+    border-radius: 0;
+    white-space: normal;
+}
+
+#b2b-benefits .b2b-benefit-card .b2b-benefit-title {
+    color: #242424;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 4px;
+}
+
+#b2b-benefits .b2b-benefit-card .b2b-benefit-subtitle {
+    color: #707070;
+    font-size: 13px;
+    line-height: 1.45;
+    margin: 0;
+}
+
+/* Smooth wave flow between #b2b-benefits and #how-ordering-works */
+#how-ordering-works.b2b-steps-section {
+    border-top: 0;
+    border-bottom: 0;
+    padding-top: 32px;
+}
+
+/* G. Desktop Vertical Logo Dividers in #clients */
+@media screen and (min-width: 768px) {
+    #clients .client-slider .owl-item .client-item {
+        border-right: 1px solid #E9E9E7;
+        padding: 0 16px;
+    }
+
+    #clients .client-slider .owl-item.active:last-child .client-item {
+        border-right: 0;
+    }
+}
+
+@media screen and (max-width: 991.98px) {
+    #b2b-benefits .b2b-benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 38px 16px;
+    }
+
+    #b2b-benefits .b2b-benefits-dots-tr {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 767.98px) {
+    #products .products-custom-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px;
+        gap: 14px;
+    }
+
+    #products .products-custom-copy {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    #products .products-custom-actions {
+        width: 100%;
+    }
+
+    #products .products-custom-actions .btn {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+
+    #b2b-benefits.b2b-benefits-section {
+        padding: 36px 0 32px;
+    }
+
+    #b2b-benefits .b2b-section-header {
+        margin-bottom: 36px;
+    }
+
+    #b2b-benefits .b2b-benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    #b2b-benefits .b2b-benefits-blob-tl {
+        width: 140px;
     }
 }
