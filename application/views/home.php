@@ -1,10 +1,11 @@
 
-<section class="hero-slider-section" aria-label="PaperOn Featured Products">
+<section class="hero-slider-section" data-po-cinema-hero aria-label="PaperOn Featured Products">
     <div class="owl-carousel banner-slider owl-theme">
         <div class="item">
             <div class="hero-slide">
                 <img src="./assets/images/hero-slide-3.webp" alt="Wholesale thermal paper roll cartons prepared for pan-India dispatch" class="hero-slide-bg" width="1600" height="900">
                 <div class="hero-scrim" aria-hidden="true"></div>
+                <div class="hero-dof-vignette" aria-hidden="true"></div>
                 <div class="container hero-content-container">
                     <div class="row">
                         <div class="col-xl-7 col-lg-8 col-md-10">
@@ -27,6 +28,7 @@
             <div class="hero-slide">
                 <img src="./assets/images/hero-slide-2.webp" alt="Direct thermal barcode and shipping labels with corrugated dispatch cartons" class="hero-slide-bg" width="1600" height="900">
                 <div class="hero-scrim" aria-hidden="true"></div>
+                <div class="hero-dof-vignette" aria-hidden="true"></div>
                 <div class="container hero-content-container">
                     <div class="row">
                         <div class="col-xl-7 col-lg-8 col-md-10">
@@ -49,6 +51,7 @@
             <div class="hero-slide">
                 <img src="./assets/images/hero-slide-1.webp" alt="POS terminal printing crisp thermal receipt beside PaperOn 57mm and 80mm thermal rolls" class="hero-slide-bg" width="1600" height="900" fetchpriority="high">
                 <div class="hero-scrim" aria-hidden="true"></div>
+                <div class="hero-dof-vignette" aria-hidden="true"></div>
                 <div class="container hero-content-container">
                     <div class="row">
                         <div class="col-xl-7 col-lg-8 col-md-10">
@@ -114,7 +117,7 @@
                         </a>
                     </div>
                 </div>
-                <div class="uc-opening-media uc-opening-slider" data-opening-slider role="region" aria-roledescription="carousel" aria-label="PaperOn Thermal Paper and Label Showcase">
+                <div class="uc-opening-media uc-opening-slider" data-opening-slider data-po-cam-frame role="region" aria-roledescription="carousel" aria-label="PaperOn Thermal Paper and Label Showcase">
                     <div class="uc-opening-slides">
                         <div class="uc-opening-slide is-active" aria-hidden="false">
                             <img src="./assets/images/opening-slide-1.jpg" alt="PaperOn 57mm and 78mm thermal billing rolls with unrolled receipt paper" width="1200" height="800">
@@ -158,7 +161,7 @@
                         <span class="uc-card-eyebrow">01 / THERMAL BILLING ROLLS FOR RETAIL</span>
                         <h4 class="uc-feature-title uc-serif-display">The Standard in High-Volume Transaction Printing</h4>
                     </div>
-                    <div class="uc-media-frame uc-media-feature">
+                    <div class="uc-media-frame uc-media-feature" data-po-cam-frame>
                         <img src="./assets/images/catalog-01-retail.jpg" width="1200" height="900" alt="Thermal billing paper rolls beside a minimalist POS touchscreen terminal" loading="lazy">
                     </div>
                     <div class="uc-feature-meta">
@@ -231,7 +234,7 @@
 
             <div class="po-overlay-grid">
                 <!-- Card 04 -->
-                <article class="po-overlay-card">
+                <article class="po-overlay-card" data-po-cam-frame>
                     <img src="./assets/images/catalog-04-counter.jpg" class="po-overlay-img" width="1200" height="800" alt="PaperOn 2-inch and 3-inch counter and takeaway thermal billing rolls" loading="lazy">
                     <div class="po-overlay-feather" aria-hidden="true"></div>
                     <div class="po-overlay-content">
@@ -252,7 +255,7 @@
                 </article>
 
                 <!-- Card 05 -->
-                <article class="po-overlay-card">
+                <article class="po-overlay-card" data-po-cam-frame>
                     <img src="./assets/images/catalog-05-kot.jpg" class="po-overlay-img" width="1200" height="675" alt="PaperOn thermal KOT and cafe receipt rolls on a kitchen counter" loading="lazy">
                     <div class="po-overlay-feather" aria-hidden="true"></div>
                     <div class="po-overlay-content">
@@ -273,7 +276,7 @@
                 </article>
 
                 <!-- Card 06 -->
-                <article class="po-overlay-card">
+                <article class="po-overlay-card" data-po-cam-frame>
                     <img src="./assets/images/catalog-06-delivery.jpg" class="po-overlay-img" width="1200" height="800" alt="PaperOn tamper-evident food packaging and delivery labels" loading="lazy">
                     <div class="po-overlay-feather" aria-hidden="true"></div>
                     <div class="po-overlay-content">
@@ -292,6 +295,70 @@
                         <a href="https://wa.me/919695816979?text=Hi%2C%20I%20am%20interested%20in%3A%0A%0A*Food%20Packaging%20%26%20Delivery%20Labels*%0A%0APlease%20provide%20more%20details%20and%20availability." target="_blank" rel="noopener noreferrer" data-enquire-product="Food Packaging &amp; Delivery Labels" class="po-card-cta">DISCUSS APPLICATION <span class="po-card-cta-arrow" aria-hidden="true">&rarr;</span></a>
                     </div>
                 </article>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chapter 03 — Technical Exploded Product View -->
+    <div id="roll-architecture" class="po-exploded-section" data-po-exploded-section aria-label="Exploded Thermal Paper Roll Anatomy">
+        <div class="po-exploded-rim-glow" aria-hidden="true"></div>
+        <div class="container po-exploded-inner">
+            <header class="po-exploded-header">
+                <div class="po-exploded-title-wrap">
+                    <span class="po-exploded-eyebrow">03 / ROLL ARCHITECTURE</span>
+                    <h3 class="po-exploded-heading">Engineered Layer by <span class="po-exploded-accent">Layer.</span></h3>
+                </div>
+                <p class="po-exploded-subtitle">Inspect the coaxial structure behind every PaperOn 57mm and 78mm thermal paper roll — built for crisp, jam-free printing.</p>
+            </header>
+
+            <div class="po-exploded-stage" data-active-layer="core" data-po-exploded-cam>
+                <div class="po-exploded-media-wrap">
+                    <img src="./assets/images/exploded-thermal-roll.webp" alt="Exploded coaxial technical view of a PaperOn thermal paper roll showing 12mm hollow core, wound thermal paper roll, and top protective coating" class="po-exploded-img" width="1344" height="756" loading="lazy">
+                    <div class="po-exploded-edge-fade" aria-hidden="true"></div>
+                </div>
+
+                <!-- Precision Interactive Annotation Pins -->
+                <button type="button" class="po-ex-pin po-ex-pin-core is-active" data-ex-layer="core" aria-pressed="true" aria-label="Inspect Layer 01: 12mm Precision Core">
+                    <span class="po-ex-pin-dot" aria-hidden="true"></span>
+                    <span class="po-ex-pin-tag"><span class="po-ex-pin-num">01</span> 12mm Core</span>
+                </button>
+
+                <button type="button" class="po-ex-pin po-ex-pin-stock" data-ex-layer="stock" aria-pressed="false" aria-label="Inspect Layer 02: 55 & 72 GSM BPA-Free Base">
+                    <span class="po-ex-pin-dot" aria-hidden="true"></span>
+                    <span class="po-ex-pin-tag"><span class="po-ex-pin-num">02</span> 55&ndash;72 GSM Roll</span>
+                </button>
+
+                <button type="button" class="po-ex-pin po-ex-pin-coat" data-ex-layer="coat" aria-pressed="false" aria-label="Inspect Layer 03: High-Sensitivity Thermal Coating">
+                    <span class="po-ex-pin-dot" aria-hidden="true"></span>
+                    <span class="po-ex-pin-tag"><span class="po-ex-pin-num">03</span> Thermal Topcoat</span>
+                </button>
+            </div>
+
+            <!-- Synchronized 3-Layer Engineering Breakdown -->
+            <div class="po-exploded-tabs" role="tablist" aria-label="Thermal roll structural layers">
+                <button type="button" class="po-ex-tab is-active" role="tab" aria-selected="true" data-ex-tab="core">
+                    <span class="po-ex-tab-head">
+                        <span class="po-ex-tab-num">01</span>
+                        <span class="po-ex-tab-title">12mm Rigid Precision Core</span>
+                    </span>
+                    <span class="po-ex-tab-desc">Uniform 12mm inner core ensures stable high-speed rotation inside EDC, KOT, and POS receipt printers.</span>
+                </button>
+
+                <button type="button" class="po-ex-tab" role="tab" aria-selected="false" data-ex-tab="stock">
+                    <span class="po-ex-tab-head">
+                        <span class="po-ex-tab-num">02</span>
+                        <span class="po-ex-tab-title">BPA-Free 55 &amp; 72 GSM Base</span>
+                    </span>
+                    <span class="po-ex-tab-desc">Precision-slit 57mm (2&quot;) and 78mm (3&quot;) dust-free rolls from 15m to 50m for jam-free continuous feeding.</span>
+                </button>
+
+                <button type="button" class="po-ex-tab" role="tab" aria-selected="false" data-ex-tab="coat">
+                    <span class="po-ex-tab-head">
+                        <span class="po-ex-tab-num">03</span>
+                        <span class="po-ex-tab-title">High-Contrast Thermal Layer</span>
+                    </span>
+                    <span class="po-ex-tab-desc">Even heat-reactive surface engineered for dark, smudge-resistant receipts and scannable barcodes under heat.</span>
+                </button>
             </div>
         </div>
     </div>

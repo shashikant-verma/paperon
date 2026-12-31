@@ -489,4 +489,103 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         });
     })();
+
+    // Scroll-Driven Camera Movement (Hero + Storytelling Frames + Exploded Assembly)
+    (function initCinematicScrollCamera() {
+        var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced) {
+            return;
+        }
+
+        var heroSection = document.querySelector('[data-po-cinema-hero]');
+        var camFrames = Array.prototype.slice.call(document.querySelectorAll('[data-po-cam-frame]'));
+        var explodedStage = document.querySelector('[data-po-exploded-cam]');
+
+        if (!heroSection && !camFrames.length && !explodedStage) {
+            return;
+        }
+
+        var ticking = false;
+        function updateCamera() {
+            ticking = false;
+            var vh = window.innerHeight || document.documentElement.clientHeight;
+
+            if (heroSection) {
+                var hRect = heroSection.getBoundingClientRect();
+                if (hRect.bottom > 0 && hRect.top < vh) {
+                    var hProgress = Math.max(0, Math.min(1, -hRect.top / Math.max(1, hRect.height)));
+                    var hScale = (1.01 + hProgress * 0.065).toFixed(4);
+                    var hY = (hProgress * 22).toFixed(1) + 'px';
+                    heroSection.style.setProperty('--po-hero-scale', hScale);
+                    heroSection.style.setProperty('--po-hero-y', hY);
+                }
+            }
+
+            for (var i = 0; i < camFrames.length; i++) {
+                var frame = camFrames[i];
+                var rect = frame.getBoundingClientRect();
+                if (rect.bottom < -40 || rect.top > vh + 40) {
+                    continue;
+                }
+                var centerNorm = ((rect.top + rect.height / 2) / vh) - 0.5;
+                var scale = (1.02 + (0.5 - Math.min(0.5, Math.abs(centerNorm))) * 0.05).toFixed(4);
+                var panX = (centerNorm * 14).toFixed(1) + 'px';
+                frame.style.setProperty('--po-cam-scale', scale);
+                frame.style.setProperty('--po-cam-x', panX);
+            }
+
+            if (explodedStage) {
+                var exRect = explodedStage.getBoundingClientRect();
+                if (exRect.bottom > 0 && exRect.top < vh) {
+                    var exDist = Math.min(1, Math.abs((exRect.top + exRect.height / 2) - vh * 0.5) / (vh * 0.7));
+                    var exScale = (1.045 - exDist * 0.045).toFixed(4);
+                    explodedStage.style.setProperty('--po-ex-cam-scale', exScale);
+                }
+            }
+        }
+
+        window.addEventListener('scroll', function () {
+            if (!ticking) {
+                ticking = true;
+                window.requestAnimationFrame(updateCamera);
+            }
+        }, { passive: true });
+        updateCamera();
+    })();
+
+    // Interactive Exploded Roll Layer Selector
+    (function initExplodedRollInspector() {
+        var stage = document.querySelector('#roll-architecture .po-exploded-stage');
+        if (!stage) {
+            return;
+        }
+        var pins = Array.prototype.slice.call(document.querySelectorAll('#roll-architecture [data-ex-layer]'));
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('#roll-architecture [data-ex-tab]'));
+
+        function setActiveLayer(layerKey) {
+            stage.setAttribute('data-active-layer', layerKey);
+            pins.forEach(function (pin) {
+                var active = pin.getAttribute('data-ex-layer') === layerKey;
+                pin.classList.toggle('is-active', active);
+                pin.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+            tabs.forEach(function (tab) {
+                var active = tab.getAttribute('data-ex-tab') === layerKey;
+                tab.classList.toggle('is-active', active);
+                tab.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+        }
+
+        pins.forEach(function (pin) {
+            pin.addEventListener('click', function () {
+                setActiveLayer(pin.getAttribute('data-ex-layer'));
+            });
+        });
+
+        tabs.forEach(function (tab) {
+            tab.addEventListener('click', function () {
+                setActiveLayer(tab.getAttribute('data-ex-tab'));
+            });
+        });
+    })();
 });
