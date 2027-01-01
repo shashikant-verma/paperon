@@ -92,7 +92,8 @@
 <script src="<?php echo base_url('assets/js/bootstrap.min.js'); ?>" defer></script>
 <script src="<?php echo base_url('assets/js/config.js'); ?>" defer></script>
 <script src="<?php echo base_url('assets/js/whatsapp-enquiry.js'); ?>" defer></script>
-<script src="<?php echo base_url('assets/js/script.js'); ?>" defer></script>
+<?php $script_js_ver = file_exists(FCPATH . 'assets/js/script.js') ? filemtime(FCPATH . 'assets/js/script.js') : '1'; ?>
+<script src="<?php echo base_url('assets/js/script.js?v=' . $script_js_ver); ?>" defer></script>
 </body>
 
 </html>

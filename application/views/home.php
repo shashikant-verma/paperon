@@ -1,3 +1,42 @@
+<noscript>
+<style>
+.hero-slider-section .banner-slider.owl-carousel {
+    display: block;
+}
+.hero-slider-section .banner-slider .item:not(:first-child) {
+    display: none;
+}
+#clients .client-slider.owl-carousel {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px 24px;
+    align-items: center;
+    padding: 12px 0;
+}
+#clients .client-slider .item {
+    min-width: 0;
+    padding: 0 8px;
+}
+@media screen and (max-width: 991.98px) {
+    #clients .client-slider.owl-carousel {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px 18px;
+    }
+}
+@media screen and (max-width: 767.98px) {
+    #clients .client-slider.owl-carousel {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px 14px;
+    }
+}
+@media screen and (max-width: 479.98px) {
+    #clients .client-slider.owl-carousel {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px 12px;
+    }
+}
+</style>
+</noscript>
 
 <section class="hero-slider-section" data-po-cinema-hero aria-label="PaperOn Featured Products">
     <div class="owl-carousel banner-slider owl-theme">
@@ -92,10 +131,10 @@
 </section>
 <section id="use_cases" class="uc-industrial-section" aria-label="PaperOn Use Cases">
     <!-- Bright Campaign Opening Introduction -->
-    <div class="uc-opening-band">
+    <div class="uc-opening-band" data-po-story-band>
         <div class="container">
             <div class="uc-opening-grid">
-                <div class="uc-opening-copy">
+                <div class="uc-opening-copy" data-po-story-fg>
                     <div class="uc-eyebrow">
                         <span class="uc-eyebrow-dot" aria-hidden="true"></span>
                         <span>PAPERON APPLICATIONS / 2026</span>
@@ -117,7 +156,7 @@
                         </a>
                     </div>
                 </div>
-                <div class="uc-opening-media uc-opening-slider" data-opening-slider data-po-cam-frame role="region" aria-roledescription="carousel" aria-label="PaperOn Thermal Paper and Label Showcase">
+                <div class="uc-opening-media uc-opening-slider" data-opening-slider data-po-cam-frame data-po-story-bg role="region" aria-roledescription="carousel" aria-label="PaperOn Thermal Paper and Label Showcase">
                     <div class="uc-opening-slides">
                         <div class="uc-opening-slide is-active" aria-hidden="false">
                             <img src="./assets/images/opening-slide-1.jpg" alt="PaperOn 57mm and 78mm thermal billing rolls with unrolled receipt paper" width="1200" height="800">
@@ -147,81 +186,102 @@
 
     <!-- Chapter 01 — Architectural Retail & Logistics -->
     <div id="uc-chapter-01" class="uc-chapter-band uc-surface-canvas">
-        <div class="container">
-            <header class="uc-chapter-header uc-chapter-header-center">
-                <span class="uc-chapter-tag">01 / ARCHITECTURAL RETAIL &amp; LOGISTICS</span>
-                <h3 class="uc-chapter-title uc-serif-display">BUILT FOR BUSINESS IN MOTION.</h3>
-                <p class="uc-chapter-desc">Industrial-grade thermal paper rolls, high-tack barcode labels, and custom-printed bulk supply engineered with precision for high-volume commercial ecosystems.</p>
-            </header>
-
-            <div class="uc-bento-grid">
-                <!-- Card 01: Large Left Feature Card -->
-                <article class="uc-card uc-card-feature">
-                    <div class="uc-feature-head">
-                        <span class="uc-card-eyebrow">01 / THERMAL BILLING ROLLS FOR RETAIL</span>
-                        <h4 class="uc-feature-title uc-serif-display">The Standard in High-Volume Transaction Printing</h4>
-                    </div>
-                    <div class="uc-media-frame uc-media-feature" data-po-cam-frame>
-                        <img src="./assets/images/catalog-01-retail.jpg" width="1200" height="900" alt="Thermal billing paper rolls beside a minimalist POS touchscreen terminal" loading="lazy">
-                    </div>
-                    <div class="uc-feature-meta">
-                        <div class="uc-inline-specs" aria-label="Specifications">
-                            <span>57mm - 80mm</span>
-                            <span class="uc-spec-divider" aria-hidden="true">|</span>
-                            <span>BPA-Free</span>
-                            <span class="uc-spec-divider" aria-hidden="true">|</span>
-                            <span>High-Speed Jam-Free</span>
-                            <span class="uc-spec-divider" aria-hidden="true">|</span>
-                            <span>Premium 55-72 GSM</span>
+        <div class="uc-deck-list">
+            <div class="uc-deck-header-layer">
+                <header class="uc-chapter-header uc-chapter-header-center">
+                    <span class="uc-chapter-tag">01 / ARCHITECTURAL RETAIL &amp; LOGISTICS</span>
+                    <h3 class="uc-chapter-title uc-serif-display">BUILT FOR BUSINESS IN MOTION.</h3>
+                    <p class="uc-chapter-desc">Industrial-grade thermal paper rolls, high-tack barcode labels, and custom-printed bulk supply engineered with precision for high-volume commercial ecosystems.</p>
+                </header>
+            </div>
+                <!-- Card 01 — SWAP IMAGE HERE: replace src with your Thermal Billing Rolls banner photo -->
+                <article class="uc-deck-card uc-deck-card-1" data-po-stack-card="1">
+                    <img src="./assets/images/catalog-01-retail.jpg" class="uc-deck-bg" width="1200" height="900" alt="Thermal billing paper rolls beside a minimalist POS touchscreen terminal" loading="lazy">
+                    <div class="uc-deck-overlay" aria-hidden="true"></div>
+                    <div class="uc-deck-content">
+                        <span class="uc-deck-badge">01 / THERMAL BILLING ROLLS</span>
+                        <h4 class="uc-deck-title">High-Volume Retail &amp; POS Printing</h4>
+                        <p class="uc-deck-desc">Engineered for smooth, jam-free high-speed checkout counters with crisp thermal contrast and clean edge slitting.</p>
+                        <div class="uc-deck-pills" aria-label="Specifications">
+                            <span class="uc-deck-pill">57mm&ndash;80mm</span>
+                            <span class="uc-deck-pill">BPA-Free</span>
+                            <span class="uc-deck-pill">55&ndash;72 GSM</span>
                         </div>
+                        <a href="https://wa.me/919695816979?text=Hi%2C%20I%20am%20interested%20in%3A%0A%0A*Thermal%20Billing%20Rolls%20(57mm-80mm%2C%2055-72%20GSM)*%0A%0APlease%20provide%20more%20details%20and%20availability." target="_blank" rel="noopener noreferrer" data-enquire-product="Thermal Billing Rolls" class="uc-deck-btn">DISCUSS APPLICATION <span class="uc-deck-btn-arrow" aria-hidden="true">&rarr;</span></a>
                     </div>
-                    <div class="uc-card-footer uc-card-footer-ruled">
-                        <a href="https://wa.me/919695816979?text=Hi%2C%20I%20am%20interested%20in%3A%0A%0A*Thermal%20Billing%20Rolls%20for%20Retail*%0A%0APlease%20provide%20more%20details%20and%20availability." target="_blank" rel="noopener noreferrer" data-enquire-product="Thermal Billing Rolls for Retail" class="uc-link-action">DISCUSS APPLICATION <span class="uc-link-arrow" aria-hidden="true">&rarr;</span></a>
+                    <div class="uc-deck-scroll-pill" aria-hidden="true">
+                        <span class="uc-deck-scroll-count">01 / 04</span>
+                        <span class="uc-deck-scroll-dot">&bull;</span>
+                        <span>Scroll <span class="uc-deck-scroll-arrow">&darr;</span></span>
                     </div>
                 </article>
 
-                <!-- Right Column: Two Stacked White Cards -->
-                <div class="uc-bento-stack">
-                    <!-- Card 02 -->
-                    <article class="uc-card uc-card-compact">
-                        <div class="uc-media-box uc-media-stack">
-                            <img src="./assets/images/catalog-02-barcode.jpg" width="1200" height="800" alt="Direct thermal barcode shipping label roll, kraft carton, and handheld barcode scanner" loading="lazy">
+                <!-- Card 02 — SWAP IMAGE HERE: replace src with your Barcode & Shipping Labels banner photo -->
+                <article class="uc-deck-card uc-deck-card-2" data-po-stack-card="2">
+                    <img src="./assets/images/catalog-02-barcode.jpg" class="uc-deck-bg" width="1200" height="800" alt="Direct thermal barcode shipping label roll, kraft carton, and handheld barcode scanner" loading="lazy">
+                    <div class="uc-deck-overlay" aria-hidden="true"></div>
+                    <div class="uc-deck-content">
+                        <span class="uc-deck-badge">02 / BARCODE &amp; SHIPPING LABELS</span>
+                        <h4 class="uc-deck-title">Heavy-Duty Acrylic Adhesive &amp; Matte Thermal Face</h4>
+                        <p class="uc-deck-desc">Strong-tack direct thermal labels engineered for scannable barcodes, warehouse carton tagging, and reliable dispatch counters.</p>
+                        <div class="uc-deck-pills" aria-label="Specifications">
+                            <span class="uc-deck-pill">High-Tack Acrylic</span>
+                            <span class="uc-deck-pill">Scratch-Proof Matte</span>
+                            <span class="uc-deck-pill">Custom Label Sizes</span>
                         </div>
-                        <div class="uc-card-body">
-                            <span class="uc-card-eyebrow">02 / BARCODE &amp; SHIPPING LABELS</span>
-                            <p class="uc-scene-desc">Heavy-duty acrylic adhesive, scratch-proof matte thermal face.</p>
-                            <div class="uc-pill-row" aria-label="Specifications">
-                                <span class="uc-spec-pill">High-Tack Acrylic</span>
-                                <span class="uc-spec-pill">Scratch-Proof</span>
-                                <span class="uc-spec-pill">Standard &amp; Custom Sizes</span>
-                            </div>
-                            <div class="uc-card-footer">
-                                <a href="https://wa.me/919695816979?text=Hi%2C%20I%20am%20interested%20in%3A%0A%0A*Barcode%20%26%20Shipping%20Labels*%0A%0APlease%20provide%20more%20details%20and%20availability." target="_blank" rel="noopener noreferrer" data-enquire-product="Barcode &amp; Shipping Labels" class="uc-link-action">DISCUSS APPLICATION <span class="uc-link-arrow" aria-hidden="true">&rarr;</span></a>
-                            </div>
-                        </div>
-                    </article>
+                        <a href="https://wa.me/919695816979?text=Hi%2C%20I%20am%20interested%20in%3A%0A%0A*Barcode%20%26%20Shipping%20Labels*%0A%0APlease%20provide%20more%20details%20and%20availability." target="_blank" rel="noopener noreferrer" data-enquire-product="Barcode &amp; Shipping Labels" class="uc-deck-btn">DISCUSS APPLICATION <span class="uc-deck-btn-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                    <div class="uc-deck-scroll-pill" aria-hidden="true">
+                        <span class="uc-deck-scroll-count">02 / 04</span>
+                        <span class="uc-deck-scroll-dot">&bull;</span>
+                        <span>Scroll <span class="uc-deck-scroll-arrow">&darr;</span></span>
+                    </div>
+                </article>
 
-                    <!-- Card 03 -->
-                    <article class="uc-card uc-card-compact">
-                        <div class="uc-media-box uc-media-stack">
-                            <img src="./assets/images/catalog-03-custom.jpg" width="1200" height="800" alt="Custom printed thermal paper rolls stacked beside kraft bulk shipping cartons" loading="lazy">
+                <!-- Card 03 — SWAP IMAGE HERE: replace src with your Custom Printed Rolls banner photo -->
+                <article class="uc-deck-card uc-deck-card-3" data-po-stack-card="3">
+                    <img src="./assets/images/catalog-03-custom.jpg" class="uc-deck-bg" width="1200" height="800" alt="Custom printed thermal paper rolls stacked beside kraft bulk shipping cartons" loading="lazy">
+                    <div class="uc-deck-overlay" aria-hidden="true"></div>
+                    <div class="uc-deck-content">
+                        <span class="uc-deck-badge">03 / CUSTOM PRINTED ROLLS</span>
+                        <h4 class="uc-deck-title">Brand Logo Integration &amp; Security Watermarks</h4>
+                        <p class="uc-deck-desc">Pre-printed back logos, promotional footers, and security marks supplied in wholesale cartons with consistent meter lengths.</p>
+                        <div class="uc-deck-pills" aria-label="Specifications">
+                            <span class="uc-deck-pill">Custom Logo Print</span>
+                            <span class="uc-deck-pill">Security Watermarks</span>
+                            <span class="uc-deck-pill">Pan-India Delivery</span>
                         </div>
-                        <div class="uc-card-body">
-                            <span class="uc-card-eyebrow">03 / CUSTOM PRINTED ROLLS &amp; BRAND SUPPLY</span>
-                            <p class="uc-scene-desc">Bespoke logo integration, security watermarks, and pre-printed receipts.</p>
-                            <div class="uc-pill-row" aria-label="Specifications">
-                                <span class="uc-spec-pill">Custom Logo Print</span>
-                                <span class="uc-spec-pill">Pan-India Delivery</span>
-                                <span class="uc-spec-pill">Contract Pricing</span>
-                            </div>
-                            <div class="uc-card-footer">
-                                <a href="https://wa.me/919695816979?text=Hi%2C%20I%20am%20interested%20in%3A%0A%0A*Custom%20Printed%20Rolls%20%26%20Brand%20Supply*%0A%0APlease%20provide%20more%20details%20and%20availability." target="_blank" rel="noopener noreferrer" data-enquire-product="Custom Printed Rolls &amp; Brand Supply" class="uc-link-action">DISCUSS APPLICATION <span class="uc-link-arrow" aria-hidden="true">&rarr;</span></a>
-                            </div>
+                        <a href="https://wa.me/919695816979?text=Hi%2C%20I%20am%20interested%20in%3A%0A%0A*Custom%20Printed%20Rolls*%0A%0APlease%20provide%20more%20details%20and%20availability." target="_blank" rel="noopener noreferrer" data-enquire-product="Custom Printed Rolls" class="uc-deck-btn">DISCUSS APPLICATION <span class="uc-deck-btn-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                    <div class="uc-deck-scroll-pill" aria-hidden="true">
+                        <span class="uc-deck-scroll-count">03 / 04</span>
+                        <span class="uc-deck-scroll-dot">&bull;</span>
+                        <span>Scroll <span class="uc-deck-scroll-arrow">&darr;</span></span>
+                    </div>
+                </article>
+
+                <!-- Card 04 — SWAP IMAGE HERE: replace src with your EDC & Swipe Machine Rolls banner photo -->
+                <article class="uc-deck-card uc-deck-card-4" data-po-stack-card="4">
+                    <img src="./assets/images/opening-slide-1.jpg" class="uc-deck-bg" width="1200" height="800" alt="PaperOn 57mm and 78mm thermal billing rolls for compact EDC payment terminals" loading="lazy">
+                    <div class="uc-deck-overlay" aria-hidden="true"></div>
+                    <div class="uc-deck-content">
+                        <span class="uc-deck-badge">04 / EDC &amp; SWIPE MACHINE ROLLS</span>
+                        <h4 class="uc-deck-title">Compact 57mm x 15m Rolls for Paytm, Pine Labs &amp; Banks</h4>
+                        <p class="uc-deck-desc">Uniform 12mm-core mini rolls tailored for portable payment terminals, card swipe machines, and handheld POS devices.</p>
+                        <div class="uc-deck-pills" aria-label="Specifications">
+                            <span class="uc-deck-pill">57mm x 15m</span>
+                            <span class="uc-deck-pill">12mm Precision Core</span>
+                            <span class="uc-deck-pill">Paytm &amp; Pine Labs Ready</span>
                         </div>
-                    </article>
-                </div>
+                        <a href="https://wa.me/919695816979?text=Hi%2C%20I%20am%20interested%20in%3A%0A%0A*EDC%20%26%20Swipe%20Machine%20Rolls%20(57mm%20x%2015m)*%0A%0APlease%20provide%20more%20details%20and%20availability." target="_blank" rel="noopener noreferrer" data-enquire-product="EDC &amp; Swipe Machine Rolls" class="uc-deck-btn">DISCUSS APPLICATION <span class="uc-deck-btn-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                    <div class="uc-deck-scroll-pill uc-deck-scroll-pill-end" aria-hidden="true">
+                        <span class="uc-deck-scroll-count">04 / 04</span>
+                        <span class="uc-deck-scroll-dot">&bull;</span>
+                        <span>More Below <span class="uc-deck-scroll-arrow">&darr;</span></span>
+                    </div>
+                </article>
             </div>
-        </div>
     </div>
 
     <!-- Chapter 02 — Food & Hospitality Specialized Applications -->
@@ -235,7 +295,7 @@
             <div class="po-overlay-grid">
                 <!-- Card 04 -->
                 <article class="po-overlay-card" data-po-cam-frame>
-                    <img src="./assets/images/catalog-04-counter.jpg" class="po-overlay-img" width="1200" height="800" alt="PaperOn 2-inch and 3-inch counter and takeaway thermal billing rolls" loading="lazy">
+                    <img src="./assets/images/catalog-04-counter.jpg" class="po-overlay-img" data-po-mask-reveal="0" width="1200" height="800" alt="PaperOn 2-inch and 3-inch counter and takeaway thermal billing rolls" loading="lazy">
                     <div class="po-overlay-feather" aria-hidden="true"></div>
                     <div class="po-overlay-content">
                         <h4 class="po-card-title"><span class="po-card-num">04 /</span> COUNTER &amp; TAKEAWAY BILLING ROLLS</h4>
@@ -256,7 +316,7 @@
 
                 <!-- Card 05 -->
                 <article class="po-overlay-card" data-po-cam-frame>
-                    <img src="./assets/images/catalog-05-kot.jpg" class="po-overlay-img" width="1200" height="675" alt="PaperOn thermal KOT and cafe receipt rolls on a kitchen counter" loading="lazy">
+                    <img src="./assets/images/catalog-05-kot.jpg" class="po-overlay-img" data-po-mask-reveal="90" width="1200" height="675" alt="PaperOn thermal KOT and cafe receipt rolls on a kitchen counter" loading="lazy">
                     <div class="po-overlay-feather" aria-hidden="true"></div>
                     <div class="po-overlay-content">
                         <h4 class="po-card-title"><span class="po-card-num">05 /</span> KOT &amp; CAFE RECEIPT ROLLS</h4>
@@ -277,7 +337,7 @@
 
                 <!-- Card 06 -->
                 <article class="po-overlay-card" data-po-cam-frame>
-                    <img src="./assets/images/catalog-06-delivery.jpg" class="po-overlay-img" width="1200" height="800" alt="PaperOn tamper-evident food packaging and delivery labels" loading="lazy">
+                    <img src="./assets/images/catalog-06-delivery.jpg" class="po-overlay-img" data-po-mask-reveal="180" width="1200" height="800" alt="PaperOn tamper-evident food packaging and delivery labels" loading="lazy">
                     <div class="po-overlay-feather" aria-hidden="true"></div>
                     <div class="po-overlay-content">
                         <h4 class="po-card-title"><span class="po-card-num">06 /</span> FOOD PACKAGING &amp; DELIVERY LABELS</h4>
@@ -385,109 +445,133 @@
     <div class="container">
         <div class="categories-header">
             <span class="categories-pill-badge">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span class="po-cat-eyebrow-dot" aria-hidden="true"></span>
                 CATEGORIES
             </span>
             <h2 class="categories-main-heading">Varied Range of <span class="text-primary">Categories</span></h2>
             <p class="categories-subtitle">High-grade thermal rolls and custom labels tailored for diverse business billing counters.</p>
         </div>
 
-        <div class="categories-grid">
-            <article class="category-card">
-                <div class="category-card-media">
-                    <img src="./assets/images/category1.webp" class="category-card-img" width="375" height="250" alt="Retail Business" loading="lazy">
-                </div>
-                <div class="category-card-body">
-                    <span class="category-micro-tag">POS BILLING</span>
-                    <h3 class="category-card-title">Retail Business</h3>
-                    <p class="category-card-desc">Supermarket &amp; retail checkout thermal receipt rolls</p>
-                    <a href="#products" class="category-spec-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
-                </div>
-            </article>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 po-cat-grid">
+            <div class="col">
+                <article class="category-card po-cat-card">
+                    <div class="category-card-media" data-po-mask-reveal="0">
+                        <img src="./assets/images/category1.webp" class="category-card-img" width="375" height="250" alt="Retail Business" loading="lazy">
+                    </div>
+                    <div class="po-cat-overlay" aria-hidden="true"></div>
+                    <span class="category-micro-tag po-cat-badge">POS BILLING</span>
+                    <div class="po-cat-content">
+                        <h3 class="category-card-title po-cat-title">Retail Business</h3>
+                        <p class="category-card-desc po-cat-desc">Supermarket &amp; retail checkout thermal receipt rolls</p>
+                        <a href="#products" class="category-spec-link po-cat-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="category-card">
-                <div class="category-card-media">
-                    <img src="./assets/images/category2.webp" class="category-card-img" width="375" height="250" alt="Fashion &amp; Apparel" loading="lazy">
-                </div>
-                <div class="category-card-body">
-                    <span class="category-micro-tag">BARCODE LABELS</span>
-                    <h3 class="category-card-title">Fashion &amp; Apparel</h3>
-                    <p class="category-card-desc">Price tags, barcode stickers &amp; shipping labels</p>
-                    <a href="#products" class="category-spec-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
-                </div>
-            </article>
+            <div class="col">
+                <article class="category-card po-cat-card">
+                    <div class="category-card-media" data-po-mask-reveal="75">
+                        <img src="./assets/images/category2.webp" class="category-card-img" width="375" height="250" alt="Fashion &amp; Apparel" loading="lazy">
+                    </div>
+                    <div class="po-cat-overlay" aria-hidden="true"></div>
+                    <span class="category-micro-tag po-cat-badge">BARCODE LABELS</span>
+                    <div class="po-cat-content">
+                        <h3 class="category-card-title po-cat-title">Fashion &amp; Apparel</h3>
+                        <p class="category-card-desc po-cat-desc">Price tags, barcode stickers &amp; shipping labels</p>
+                        <a href="#products" class="category-spec-link po-cat-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="category-card">
-                <div class="category-card-media">
-                    <img src="./assets/images/category3.webp" class="category-card-img" width="800" height="534" alt="Laundry" loading="lazy">
-                </div>
-                <div class="category-card-body">
-                    <span class="category-micro-tag">HEAVY DUTY ROLLS</span>
-                    <h3 class="category-card-title">Laundry</h3>
-                    <p class="category-card-desc">Water-resistant receipt &amp; tracking rolls</p>
-                    <a href="#products" class="category-spec-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
-                </div>
-            </article>
+            <div class="col">
+                <article class="category-card po-cat-card">
+                    <div class="category-card-media" data-po-mask-reveal="150">
+                        <img src="./assets/images/category3.webp" class="category-card-img" width="800" height="534" alt="Laundry" loading="lazy">
+                    </div>
+                    <div class="po-cat-overlay" aria-hidden="true"></div>
+                    <span class="category-micro-tag po-cat-badge">HEAVY DUTY ROLLS</span>
+                    <div class="po-cat-content">
+                        <h3 class="category-card-title po-cat-title">Laundry</h3>
+                        <p class="category-card-desc po-cat-desc">Water-resistant receipt &amp; tracking rolls</p>
+                        <a href="#products" class="category-spec-link po-cat-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="category-card">
-                <div class="category-card-media">
-                    <img src="./assets/images/category4.webp" class="category-card-img" width="800" height="533" alt="Barber Shop" loading="lazy">
-                </div>
-                <div class="category-card-body">
-                    <span class="category-micro-tag">BILLING ROLLS</span>
-                    <h3 class="category-card-title">Barber Shop</h3>
-                    <p class="category-card-desc">Receipt rolls for salons, spas &amp; beauty billing</p>
-                    <a href="#products" class="category-spec-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
-                </div>
-            </article>
+            <div class="col">
+                <article class="category-card po-cat-card">
+                    <div class="category-card-media" data-po-mask-reveal="225">
+                        <img src="./assets/images/category4.webp" class="category-card-img" width="800" height="533" alt="Barber Shop" loading="lazy">
+                    </div>
+                    <div class="po-cat-overlay" aria-hidden="true"></div>
+                    <span class="category-micro-tag po-cat-badge">BILLING ROLLS</span>
+                    <div class="po-cat-content">
+                        <h3 class="category-card-title po-cat-title">Barber Shop</h3>
+                        <p class="category-card-desc po-cat-desc">Receipt rolls for salons, spas &amp; beauty billing</p>
+                        <a href="#products" class="category-spec-link po-cat-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="category-card">
-                <div class="category-card-media">
-                    <img src="./assets/images/category5.webp" class="category-card-img" width="640" height="800" alt="Cafe &amp; Restaurant" loading="lazy">
-                </div>
-                <div class="category-card-body">
-                    <span class="category-micro-tag">KOT + BILLING</span>
-                    <h3 class="category-card-title">Cafe &amp; Restaurant</h3>
-                    <p class="category-card-desc">Kitchen order tickets &amp; billing counter rolls</p>
-                    <a href="#products" class="category-spec-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
-                </div>
-            </article>
+            <div class="col">
+                <article class="category-card po-cat-card">
+                    <div class="category-card-media">
+                        <img src="./assets/images/category5.webp" class="category-card-img" width="640" height="800" alt="Cafe &amp; Restaurant" loading="lazy">
+                    </div>
+                    <div class="po-cat-overlay" aria-hidden="true"></div>
+                    <span class="category-micro-tag po-cat-badge">KOT + BILLING</span>
+                    <div class="po-cat-content">
+                        <h3 class="category-card-title po-cat-title">Cafe &amp; Restaurant</h3>
+                        <p class="category-card-desc po-cat-desc">Kitchen order tickets &amp; billing counter rolls</p>
+                        <a href="#products" class="category-spec-link po-cat-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="category-card">
-                <div class="category-card-media">
-                    <img src="./assets/images/category6.webp" class="category-card-img" width="740" height="492" alt="Cake Store" loading="lazy">
-                </div>
-                <div class="category-card-body">
-                    <span class="category-micro-tag">RECEIPT ROLLS</span>
-                    <h3 class="category-card-title">Cake Store</h3>
-                    <p class="category-card-desc">Confectionery billing &amp; packaging labels</p>
-                    <a href="#products" class="category-spec-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
-                </div>
-            </article>
+            <div class="col">
+                <article class="category-card po-cat-card">
+                    <div class="category-card-media">
+                        <img src="./assets/images/category6.webp" class="category-card-img" width="740" height="492" alt="Cake Store" loading="lazy">
+                    </div>
+                    <div class="po-cat-overlay" aria-hidden="true"></div>
+                    <span class="category-micro-tag po-cat-badge">RECEIPT ROLLS</span>
+                    <div class="po-cat-content">
+                        <h3 class="category-card-title po-cat-title">Cake Store</h3>
+                        <p class="category-card-desc po-cat-desc">Confectionery billing &amp; packaging labels</p>
+                        <a href="#products" class="category-spec-link po-cat-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="category-card">
-                <div class="category-card-media">
-                    <img src="./assets/images/category7.webp" class="category-card-img" width="800" height="600" alt="Grocery Store" loading="lazy">
-                </div>
-                <div class="category-card-body">
-                    <span class="category-micro-tag">POS &amp; LABELS</span>
-                    <h3 class="category-card-title">Grocery Store</h3>
-                    <p class="category-card-desc">Weighing scale stickers &amp; billing thermal rolls</p>
-                    <a href="#products" class="category-spec-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
-                </div>
-            </article>
+            <div class="col">
+                <article class="category-card po-cat-card">
+                    <div class="category-card-media">
+                        <img src="./assets/images/category7.webp" class="category-card-img" width="800" height="600" alt="Grocery Store" loading="lazy">
+                    </div>
+                    <div class="po-cat-overlay" aria-hidden="true"></div>
+                    <span class="category-micro-tag po-cat-badge">POS &amp; LABELS</span>
+                    <div class="po-cat-content">
+                        <h3 class="category-card-title po-cat-title">Grocery Store</h3>
+                        <p class="category-card-desc po-cat-desc">Weighing scale stickers &amp; billing thermal rolls</p>
+                        <a href="#products" class="category-spec-link po-cat-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
 
-            <article class="category-card">
-                <div class="category-card-media">
-                    <img src="./assets/images/category8.webp" class="category-card-img" width="800" height="533" alt="Beverages" loading="lazy">
-                </div>
-                <div class="category-card-body">
-                    <span class="category-micro-tag">PACKAGING LABELS</span>
-                    <h3 class="category-card-title">Beverages</h3>
-                    <p class="category-card-desc">Waterproof beverage &amp; bottle identification labels</p>
-                    <a href="#products" class="category-spec-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
-                </div>
-            </article>
+            <div class="col">
+                <article class="category-card po-cat-card">
+                    <div class="category-card-media">
+                        <img src="./assets/images/category8.webp" class="category-card-img" width="800" height="533" alt="Beverages" loading="lazy">
+                    </div>
+                    <div class="po-cat-overlay" aria-hidden="true"></div>
+                    <span class="category-micro-tag po-cat-badge">PACKAGING LABELS</span>
+                    <div class="po-cat-content">
+                        <h3 class="category-card-title po-cat-title">Beverages</h3>
+                        <p class="category-card-desc po-cat-desc">Waterproof beverage &amp; bottle identification labels</p>
+                        <a href="#products" class="category-spec-link po-cat-link">View Specs <span class="category-spec-arrow" aria-hidden="true">&rarr;</span></a>
+                    </div>
+                </article>
+            </div>
         </div>
     </div>
 </section>
@@ -1287,7 +1371,7 @@
         </div>
 
         <div class="b2b-steps-row">
-            <div class="b2b-step-card">
+            <div class="b2b-step-card is-active" data-step-index="0">
                 <span class="b2b-card-fx-surface" aria-hidden="true"></span>
                 <span class="b2b-step-circle" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1302,9 +1386,11 @@
                 </div>
             </div>
 
-            <span class="b2b-step-arrow" aria-hidden="true">&rarr;</span>
+            <span class="b2b-step-connector" data-step-connector="0" aria-hidden="true">
+                <span class="b2b-step-beam"></span>
+            </span>
 
-            <div class="b2b-step-card">
+            <div class="b2b-step-card" data-step-index="1">
                 <span class="b2b-card-fx-surface" aria-hidden="true"></span>
                 <span class="b2b-step-circle" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1320,9 +1406,11 @@
                 </div>
             </div>
 
-            <span class="b2b-step-arrow" aria-hidden="true">&rarr;</span>
+            <span class="b2b-step-connector" data-step-connector="1" aria-hidden="true">
+                <span class="b2b-step-beam"></span>
+            </span>
 
-            <div class="b2b-step-card">
+            <div class="b2b-step-card" data-step-index="2">
                 <span class="b2b-card-fx-surface" aria-hidden="true"></span>
                 <span class="b2b-step-circle" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1336,9 +1424,11 @@
                 </div>
             </div>
 
-            <span class="b2b-step-arrow" aria-hidden="true">&rarr;</span>
+            <span class="b2b-step-connector" data-step-connector="2" aria-hidden="true">
+                <span class="b2b-step-beam"></span>
+            </span>
 
-            <div class="b2b-step-card">
+            <div class="b2b-step-card" data-step-index="3">
                 <span class="b2b-card-fx-surface" aria-hidden="true"></span>
                 <span class="b2b-step-circle" aria-hidden="true">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
